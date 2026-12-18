@@ -1,0 +1,130 @@
+[
+ {
+  "crop": "Bengal Gram (Chana)",
+  "followed_ratio": 1.0016,
+  "not_followed_ratio": 0.6133,
+  "n_followed": 5847,
+  "n_not": 1387,
+  "uplift_pct": 63.3
+ },
+ {
+  "crop": "Sugarcane",
+  "followed_ratio": 1.0925,
+  "not_followed_ratio": 0.7174,
+  "n_followed": 5182,
+  "n_not": 1362,
+  "uplift_pct": 52.3
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "followed_ratio": 1.0184,
+  "not_followed_ratio": 0.6914,
+  "n_followed": 5973,
+  "n_not": 1700,
+  "uplift_pct": 47.3
+ },
+ {
+  "crop": "Cotton",
+  "followed_ratio": 1.0067,
+  "not_followed_ratio": 0.7143,
+  "n_followed": 7668,
+  "n_not": 2434,
+  "uplift_pct": 40.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "followed_ratio": 1.0581,
+  "not_followed_ratio": 0.7647,
+  "n_followed": 4328,
+  "n_not": 3061,
+  "uplift_pct": 38.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "followed_ratio": 1.0163,
+  "not_followed_ratio": 0.7745,
+  "n_followed": 2745,
+  "n_not": 664,
+  "uplift_pct": 31.2
+ },
+ {
+  "crop": "Green Gram",
+  "followed_ratio": 0.9916,
+  "not_followed_ratio": 0.7874,
+  "n_followed": 1445,
+  "n_not": 2304,
+  "uplift_pct": 25.9
+ },
+ {
+  "crop": "Potato",
+  "followed_ratio": 0.9606,
+  "not_followed_ratio": 0.7781,
+  "n_followed": 3274,
+  "n_not": 1177,
+  "uplift_pct": 23.5
+ },
+ {
+  "crop": "Jowar (Sorghum)",
+  "followed_ratio": 0.9769,
+  "not_followed_ratio": 0.7945,
+  "n_followed": 2128,
+  "n_not": 1734,
+  "uplift_pct": 23.0
+ },
+ {
+  "crop": "Sunflower",
+  "followed_ratio": 0.9253,
+  "not_followed_ratio": 0.7567,
+  "n_followed": 904,
+  "n_not": 3529,
+  "uplift_pct": 22.3
+ },
+ {
+  "crop": "Groundnut",
+  "followed_ratio": 0.8928,
+  "not_followed_ratio": 0.7304,
+  "n_followed": 2549,
+  "n_not": 3963,
+  "uplift_pct": 22.2
+ },
+ {
+  "crop": "Onion",
+  "followed_ratio": 0.9651,
+  "not_followed_ratio": 0.8602,
+  "n_followed": 5604,
+  "n_not": 2106,
+  "uplift_pct": 12.2
+ },
+ {
+  "crop": "Maize",
+  "followed_ratio": 0.956,
+  "not_followed_ratio": 0.8551,
+  "n_followed": 26390,
+  "n_not": 4448,
+  "uplift_pct": 11.8
+ },
+ {
+  "crop": "Chilli (Dry)",
+  "followed_ratio": 0.9664,
+  "not_followed_ratio": 0.885,
+  "n_followed": 3860,
+  "n_not": 798,
+  "uplift_pct": 9.2
+ },
+ {
+  "crop": "Tomato",
+  "followed_ratio": 0.8849,
+  "not_followed_ratio": 0.8932,
+  "n_followed": 5704,
+  "n_not": 3188,
+  "uplift_pct": -0.9
+ },
+ {
+  "crop": "Banana",
+  "followed_ratio": 0.861,
+  "not_followed_ratio": 0.8865,
+  "n_followed": 5910,
+  "n_not": 715,
+  "uplift_pct": -2.9
+ }
+]

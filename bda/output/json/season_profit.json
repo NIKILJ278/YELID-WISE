@@ -1,0 +1,86 @@
+[
+ {
+  "season": "Kharif",
+  "irrigation": "Borewell",
+  "harvests": 18346,
+  "avg_profit_ha": 147198.5118,
+  "yield_ratio": 1.0173
+ },
+ {
+  "season": "Kharif",
+  "irrigation": "Canal",
+  "harvests": 7574,
+  "avg_profit_ha": 143065.5511,
+  "yield_ratio": 1.0199
+ },
+ {
+  "season": "Kharif",
+  "irrigation": "Drip",
+  "harvests": 7007,
+  "avg_profit_ha": 181209.9456,
+  "yield_ratio": 1.0205
+ },
+ {
+  "season": "Kharif",
+  "irrigation": "Rainfed",
+  "harvests": 31621,
+  "avg_profit_ha": 71579.8299,
+  "yield_ratio": 0.7864
+ },
+ {
+  "season": "Rabi",
+  "irrigation": "Borewell",
+  "harvests": 9766,
+  "avg_profit_ha": 136679.1557,
+  "yield_ratio": 1.0164
+ },
+ {
+  "season": "Rabi",
+  "irrigation": "Canal",
+  "harvests": 3950,
+  "avg_profit_ha": 116479.3977,
+  "yield_ratio": 1.0067
+ },
+ {
+  "season": "Rabi",
+  "irrigation": "Drip",
+  "harvests": 4031,
+  "avg_profit_ha": 179673.5171,
+  "yield_ratio": 1.0116
+ },
+ {
+  "season": "Rabi",
+  "irrigation": "Rainfed",
+  "harvests": 15712,
+  "avg_profit_ha": 69149.4198,
+  "yield_ratio": 0.7799
+ },
+ {
+  "season": "Summer",
+  "irrigation": "Borewell",
+  "harvests": 13593,
+  "avg_profit_ha": 168095.5049,
+  "yield_ratio": 1.0425
+ },
+ {
+  "season": "Summer",
+  "irrigation": "Canal",
+  "harvests": 5251,
+  "avg_profit_ha": 156942.3985,
+  "yield_ratio": 1.0502
+ },
+ {
+  "season": "Summer",
+  "irrigation": "Drip",
+  "harvests": 6103,
+  "avg_profit_ha": 196960.4143,
+  "yield_ratio": 1.0335
+ },
+ {
+  "season": "Summer",
+  "irrigation": "Rainfed",
+  "harvests": 16849,
+  "avg_profit_ha": 77109.3642,
+  "yield_ratio": 0.7261
+ }
+]

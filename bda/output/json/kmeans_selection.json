@@ -1,0 +1,37 @@
+[
+ {
+  "k": 2,
+  "silhouette": 0.3652,
+  "wssse": 123582.3,
+  "wssse_drop_next_pct": 14.5
+ },
+ {
+  "k": 3,
+  "silhouette": 0.3429,
+  "wssse": 105674.2,
+  "wssse_drop_next_pct": 14.1
+ },
+ {
+  "k": 4,
+  "silhouette": 0.3615,
+  "wssse": 90824.0,
+  "wssse_drop_next_pct": 5.0
+ },
+ {
+  "k": 5,
+  "silhouette": 0.3267,
+  "wssse": 86298.5,
+  "wssse_drop_next_pct": 8.1
+ },
+ {
+  "k": 6,
+  "silhouette": 0.3042,
+  "wssse": 79328.3,
+  "wssse_drop_next_pct": 5.9
+ },
+ {
+  "k": 7,
+  "silhouette": 0.3194,
+  "wssse": 74652.4
+ }
+]

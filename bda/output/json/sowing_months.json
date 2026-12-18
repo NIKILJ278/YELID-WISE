@@ -1,0 +1,62 @@
+[
+ {
+  "sowing_month": 1,
+  "requests": 103467,
+  "season": "Summer"
+ },
+ {
+  "sowing_month": 2,
+  "requests": 96887,
+  "season": "Summer"
+ },
+ {
+  "sowing_month": 3,
+  "requests": 62510,
+  "season": "Summer"
+ },
+ {
+  "sowing_month": 4,
+  "requests": 67521,
+  "season": "Summer"
+ },
+ {
+  "sowing_month": 5,
+  "requests": 181434,
+  "season": "Kharif"
+ },
+ {
+  "sowing_month": 6,
+  "requests": 332590,
+  "season": "Kharif"
+ },
+ {
+  "sowing_month": 7,
+  "requests": 344065,
+  "season": "Kharif"
+ },
+ {
+  "sowing_month": 8,
+  "requests": 219828,
+  "season": "Kharif"
+ },
+ {
+  "sowing_month": 9,
+  "requests": 148416,
+  "season": "Kharif"
+ },
+ {
+  "sowing_month": 10,
+  "requests": 170275,
+  "season": "Rabi"
+ },
+ {
+  "sowing_month": 11,
+  "requests": 158627,
+  "season": "Rabi"
+ },
+ {
+  "sowing_month": 12,
+  "requests": 109712,
+  "season": "Rabi"
+ }
+]

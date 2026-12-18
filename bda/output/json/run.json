@@ -1,0 +1,8 @@
+{
+ "spark_version": "4.3.0",
+ "master": "local[*]",
+ "cores": 2,
+ "finished": "2026-12-17T08:05:34",
+ "clean_requests": 1995332,
+ "clean_harvests": 139803
+}

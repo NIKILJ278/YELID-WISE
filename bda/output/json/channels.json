@@ -1,0 +1,262 @@
+[
+ {
+  "channel": "App",
+  "hour": 2,
+  "count": 13
+ },
+ {
+  "channel": "App",
+  "hour": 3,
+  "count": 624
+ },
+ {
+  "channel": "App",
+  "hour": 4,
+  "count": 10237
+ },
+ {
+  "channel": "App",
+  "hour": 5,
+  "count": 63735
+ },
+ {
+  "channel": "App",
+  "hour": 6,
+  "count": 159614
+ },
+ {
+  "channel": "App",
+  "hour": 7,
+  "count": 159189
+ },
+ {
+  "channel": "App",
+  "hour": 8,
+  "count": 63672
+ },
+ {
+  "channel": "App",
+  "hour": 9,
+  "count": 25494
+ },
+ {
+  "channel": "App",
+  "hour": 10,
+  "count": 16133
+ },
+ {
+  "channel": "App",
+  "hour": 11,
+  "count": 15579
+ },
+ {
+  "channel": "App",
+  "hour": 12,
+  "count": 15643
+ },
+ {
+  "channel": "App",
+  "hour": 13,
+  "count": 15531
+ },
+ {
+  "channel": "App",
+  "hour": 14,
+  "count": 15618
+ },
+ {
+  "channel": "App",
+  "hour": 15,
+  "count": 15657
+ },
+ {
+  "channel": "App",
+  "hour": 16,
+  "count": 18135
+ },
+ {
+  "channel": "App",
+  "hour": 17,
+  "count": 32691
+ },
+ {
+  "channel": "App",
+  "hour": 18,
+  "count": 79410
+ },
+ {
+  "channel": "App",
+  "hour": 19,
+  "count": 123617
+ },
+ {
+  "channel": "App",
+  "hour": 20,
+  "count": 123395
+ },
+ {
+  "channel": "App",
+  "hour": 21,
+  "count": 64397
+ },
+ {
+  "channel": "App",
+  "hour": 22,
+  "count": 17375
+ },
+ {
+  "channel": "App",
+  "hour": 23,
+  "count": 2645
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 9,
+  "count": 37444
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 10,
+  "count": 37717
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 11,
+  "count": 37357
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 12,
+  "count": 37490
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 13,
+  "count": 37255
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 14,
+  "count": 37788
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 15,
+  "count": 37497
+ },
+ {
+  "channel": "Kiosk",
+  "hour": 16,
+  "count": 37195
+ },
+ {
+  "channel": "Web",
+  "hour": 2,
+  "count": 7
+ },
+ {
+  "channel": "Web",
+  "hour": 3,
+  "count": 381
+ },
+ {
+  "channel": "Web",
+  "hour": 4,
+  "count": 6326
+ },
+ {
+  "channel": "Web",
+  "hour": 5,
+  "count": 40483
+ },
+ {
+  "channel": "Web",
+  "hour": 6,
+  "count": 100626
+ },
+ {
+  "channel": "Web",
+  "hour": 7,
+  "count": 101039
+ },
+ {
+  "channel": "Web",
+  "hour": 8,
+  "count": 40302
+ },
+ {
+  "channel": "Web",
+  "hour": 9,
+  "count": 16183
+ },
+ {
+  "channel": "Web",
+  "hour": 10,
+  "count": 10065
+ },
+ {
+  "channel": "Web",
+  "hour": 11,
+  "count": 10074
+ },
+ {
+  "channel": "Web",
+  "hour": 12,
+  "count": 9825
+ },
+ {
+  "channel": "Web",
+  "hour": 13,
+  "count": 9866
+ },
+ {
+  "channel": "Web",
+  "hour": 14,
+  "count": 9947
+ },
+ {
+  "channel": "Web",
+  "hour": 15,
+  "count": 9828
+ },
+ {
+  "channel": "Web",
+  "hour": 16,
+  "count": 11212
+ },
+ {
+  "channel": "Web",
+  "hour": 17,
+  "count": 20808
+ },
+ {
+  "channel": "Web",
+  "hour": 18,
+  "count": 50546
+ },
+ {
+  "channel": "Web",
+  "hour": 19,
+  "count": 78399
+ },
+ {
+  "channel": "Web",
+  "hour": 20,
+  "count": 78129
+ },
+ {
+  "channel": "Web",
+  "hour": 21,
+  "count": 40622
+ },
+ {
+  "channel": "Web",
+  "hour": 22,
+  "count": 10885
+ },
+ {
+  "channel": "Web",
+  "hour": 23,
+  "count": 1632
+ }
+]

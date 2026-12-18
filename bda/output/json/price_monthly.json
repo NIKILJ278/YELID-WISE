@@ -1,0 +1,1682 @@
+[
+ {
+  "crop": "Cotton",
+  "month": "2024-01-01",
+  "price": 6653.863,
+  "arrivals": 124190.7
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-02-01",
+  "price": 7093.8467,
+  "arrivals": 104722.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-03-01",
+  "price": 7512.3077,
+  "arrivals": 100468.8
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-04-01",
+  "price": 7838.1423,
+  "arrivals": 94177.2
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-05-01",
+  "price": 7913.4222,
+  "arrivals": 92759.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-06-01",
+  "price": 7863.2787,
+  "arrivals": 88960.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-07-01",
+  "price": 7556.9988,
+  "arrivals": 102173.0
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-08-01",
+  "price": 7094.8395,
+  "arrivals": 110974.6
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-09-01",
+  "price": 6756.452,
+  "arrivals": 114495.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-10-01",
+  "price": 6431.9481,
+  "arrivals": 134503.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-11-01",
+  "price": 6269.7321,
+  "arrivals": 132115.3
+ },
+ {
+  "crop": "Cotton",
+  "month": "2024-12-01",
+  "price": 6346.6795,
+  "arrivals": 127081.6
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-01-01",
+  "price": 6728.2877,
+  "arrivals": 121599.6
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-02-01",
+  "price": 7182.3972,
+  "arrivals": 100741.0
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-03-01",
+  "price": 7556.9897,
+  "arrivals": 96991.8
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-04-01",
+  "price": 7832.1038,
+  "arrivals": 93079.5
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-05-01",
+  "price": 8000.537,
+  "arrivals": 94322.8
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-06-01",
+  "price": 7824.0173,
+  "arrivals": 88746.2
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-07-01",
+  "price": 7555.8444,
+  "arrivals": 101568.3
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-08-01",
+  "price": 7143.5551,
+  "arrivals": 106091.5
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-09-01",
+  "price": 6735.5833,
+  "arrivals": 116867.8
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-10-01",
+  "price": 6460.9346,
+  "arrivals": 130204.2
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-11-01",
+  "price": 6382.6613,
+  "arrivals": 123702.2
+ },
+ {
+  "crop": "Cotton",
+  "month": "2025-12-01",
+  "price": 6494.8309,
+  "arrivals": 129898.6
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-01-01",
+  "price": 6767.1123,
+  "arrivals": 121037.6
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-02-01",
+  "price": 7220.8292,
+  "arrivals": 96439.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-03-01",
+  "price": 7648.5103,
+  "arrivals": 96283.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-04-01",
+  "price": 7920.0077,
+  "arrivals": 89852.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-05-01",
+  "price": 8099.6885,
+  "arrivals": 88752.8
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-06-01",
+  "price": 7955.9167,
+  "arrivals": 89553.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-07-01",
+  "price": 7650.3506,
+  "arrivals": 102294.9
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-08-01",
+  "price": 7276.0449,
+  "arrivals": 103978.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-09-01",
+  "price": 6801.0154,
+  "arrivals": 115669.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-10-01",
+  "price": 6529.4543,
+  "arrivals": 127933.4
+ },
+ {
+  "crop": "Cotton",
+  "month": "2026-11-01",
+  "price": 6379.124,
+  "arrivals": 123454.8
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-01-01",
+  "price": 6788.7827,
+  "arrivals": 119256.7
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-02-01",
+  "price": 7255.268,
+  "arrivals": 99855.1
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-03-01",
+  "price": 7678.8449,
+  "arrivals": 98653.1
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-04-01",
+  "price": 7801.0,
+  "arrivals": 94047.3
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-05-01",
+  "price": 7703.3864,
+  "arrivals": 99152.9
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-06-01",
+  "price": 7387.332,
+  "arrivals": 97059.6
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-07-01",
+  "price": 6962.1691,
+  "arrivals": 113878.5
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-08-01",
+  "price": 6585.3247,
+  "arrivals": 124558.9
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-09-01",
+  "price": 6311.44,
+  "arrivals": 122183.1
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-10-01",
+  "price": 6128.2506,
+  "arrivals": 135900.9
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-11-01",
+  "price": 6301.5359,
+  "arrivals": 125931.3
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2024-12-01",
+  "price": 6743.0282,
+  "arrivals": 116115.5
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-01-01",
+  "price": 7135.7704,
+  "arrivals": 109119.9
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-02-01",
+  "price": 7651.7597,
+  "arrivals": 88720.2
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-03-01",
+  "price": 7932.5269,
+  "arrivals": 90487.4
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-04-01",
+  "price": 8029.9808,
+  "arrivals": 87286.1
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-05-01",
+  "price": 7982.6395,
+  "arrivals": 92504.1
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-06-01",
+  "price": 7774.0133,
+  "arrivals": 91213.0
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-07-01",
+  "price": 7353.0778,
+  "arrivals": 105501.3
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-08-01",
+  "price": 6930.8808,
+  "arrivals": 111498.0
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-09-01",
+  "price": 6643.6513,
+  "arrivals": 120587.4
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-10-01",
+  "price": 6514.7111,
+  "arrivals": 126971.4
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-11-01",
+  "price": 6679.124,
+  "arrivals": 113254.7
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2025-12-01",
+  "price": 7036.2148,
+  "arrivals": 114009.7
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-01-01",
+  "price": 7552.9247,
+  "arrivals": 103452.8
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-02-01",
+  "price": 8040.4778,
+  "arrivals": 82415.9
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-03-01",
+  "price": 8390.7026,
+  "arrivals": 82836.6
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-04-01",
+  "price": 8551.1269,
+  "arrivals": 80478.8
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-05-01",
+  "price": 8374.2423,
+  "arrivals": 82278.7
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-06-01",
+  "price": 8043.9615,
+  "arrivals": 87494.2
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-07-01",
+  "price": 7713.537,
+  "arrivals": 97249.8
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-08-01",
+  "price": 7243.0192,
+  "arrivals": 102750.2
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-09-01",
+  "price": 6919.0744,
+  "arrivals": 111965.6
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-10-01",
+  "price": 6835.2457,
+  "arrivals": 117113.6
+ },
+ {
+  "crop": "Groundnut",
+  "month": "2026-11-01",
+  "price": 7016.3613,
+  "arrivals": 106911.3
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-01-01",
+  "price": 2262.0728,
+  "arrivals": 120849.0
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-02-01",
+  "price": 2381.948,
+  "arrivals": 105061.5
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-03-01",
+  "price": 2401.0231,
+  "arrivals": 107352.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-04-01",
+  "price": 2397.6974,
+  "arrivals": 107318.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-05-01",
+  "price": 2307.6358,
+  "arrivals": 117826.8
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-06-01",
+  "price": 2184.4667,
+  "arrivals": 115391.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-07-01",
+  "price": 2082.6111,
+  "arrivals": 138006.9
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-08-01",
+  "price": 2001.0086,
+  "arrivals": 144471.3
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-09-01",
+  "price": 1977.6227,
+  "arrivals": 138635.1
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-10-01",
+  "price": 2011.0173,
+  "arrivals": 144482.8
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-11-01",
+  "price": 2107.3244,
+  "arrivals": 127991.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2024-12-01",
+  "price": 2273.7231,
+  "arrivals": 115996.9
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-01-01",
+  "price": 2424.6407,
+  "arrivals": 107735.1
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-02-01",
+  "price": 2553.5556,
+  "arrivals": 90941.5
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-03-01",
+  "price": 2609.4628,
+  "arrivals": 94614.4
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-04-01",
+  "price": 2575.2192,
+  "arrivals": 94073.2
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-05-01",
+  "price": 2475.758,
+  "arrivals": 105188.0
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-06-01",
+  "price": 2382.1853,
+  "arrivals": 102360.3
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-07-01",
+  "price": 2227.6062,
+  "arrivals": 122356.1
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-08-01",
+  "price": 2151.4795,
+  "arrivals": 125991.0
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-09-01",
+  "price": 2132.1333,
+  "arrivals": 128843.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-10-01",
+  "price": 2183.258,
+  "arrivals": 129568.7
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-11-01",
+  "price": 2330.1467,
+  "arrivals": 108804.3
+ },
+ {
+  "crop": "Maize",
+  "month": "2025-12-01",
+  "price": 2471.0963,
+  "arrivals": 107207.0
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-01-01",
+  "price": 2606.2185,
+  "arrivals": 96788.1
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-02-01",
+  "price": 2720.5681,
+  "arrivals": 82387.1
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-03-01",
+  "price": 2809.3808,
+  "arrivals": 83477.2
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-04-01",
+  "price": 2798.1949,
+  "arrivals": 86440.8
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-05-01",
+  "price": 2700.7436,
+  "arrivals": 89908.9
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-06-01",
+  "price": 2544.6833,
+  "arrivals": 96735.0
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-07-01",
+  "price": 2417.4765,
+  "arrivals": 110671.2
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-08-01",
+  "price": 2314.6679,
+  "arrivals": 112744.4
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-09-01",
+  "price": 2299.6769,
+  "arrivals": 113727.4
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-10-01",
+  "price": 2335.7247,
+  "arrivals": 113044.3
+ },
+ {
+  "crop": "Maize",
+  "month": "2026-11-01",
+  "price": 2472.752,
+  "arrivals": 98414.3
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-01-01",
+  "price": 1820.4605,
+  "arrivals": 353026.6
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-02-01",
+  "price": 1934.856,
+  "arrivals": 301949.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-03-01",
+  "price": 1998.409,
+  "arrivals": 291909.8
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-04-01",
+  "price": 2045.8833,
+  "arrivals": 286032.6
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-05-01",
+  "price": 2037.884,
+  "arrivals": 295920.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-06-01",
+  "price": 1973.0733,
+  "arrivals": 291650.6
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-07-01",
+  "price": 1866.1395,
+  "arrivals": 338754.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-08-01",
+  "price": 1751.9198,
+  "arrivals": 376446.5
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-09-01",
+  "price": 1690.5147,
+  "arrivals": 374504.5
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-10-01",
+  "price": 1656.9765,
+  "arrivals": 411132.5
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-11-01",
+  "price": 1693.4628,
+  "arrivals": 383134.0
+ },
+ {
+  "crop": "Onion",
+  "month": "2024-12-01",
+  "price": 1769.3923,
+  "arrivals": 352042.8
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-01-01",
+  "price": 1895.2877,
+  "arrivals": 332206.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-02-01",
+  "price": 2028.1486,
+  "arrivals": 268583.5
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-03-01",
+  "price": 2109.3141,
+  "arrivals": 273329.3
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-04-01",
+  "price": 2152.9385,
+  "arrivals": 267912.8
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-05-01",
+  "price": 2120.5346,
+  "arrivals": 278986.2
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-06-01",
+  "price": 2061.7373,
+  "arrivals": 273274.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-07-01",
+  "price": 1968.4481,
+  "arrivals": 318859.0
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-08-01",
+  "price": 1859.1372,
+  "arrivals": 334831.8
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-09-01",
+  "price": 2486.3936,
+  "arrivals": 225832.0
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-10-01",
+  "price": 3776.0333,
+  "arrivals": 120999.4
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-11-01",
+  "price": 2949.5173,
+  "arrivals": 161785.1
+ },
+ {
+  "crop": "Onion",
+  "month": "2025-12-01",
+  "price": 1954.5827,
+  "arrivals": 324350.2
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-01-01",
+  "price": 1994.2272,
+  "arrivals": 307704.2
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-02-01",
+  "price": 2151.8361,
+  "arrivals": 247879.9
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-03-01",
+  "price": 2237.3795,
+  "arrivals": 254864.1
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-04-01",
+  "price": 2262.3,
+  "arrivals": 249295.8
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-05-01",
+  "price": 2253.8974,
+  "arrivals": 253961.0
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-06-01",
+  "price": 2150.7128,
+  "arrivals": 263346.9
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-07-01",
+  "price": 2036.2654,
+  "arrivals": 300541.6
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-08-01",
+  "price": 1927.5038,
+  "arrivals": 309525.6
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-09-01",
+  "price": 1844.3859,
+  "arrivals": 332831.3
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-10-01",
+  "price": 1813.6716,
+  "arrivals": 344317.7
+ },
+ {
+  "crop": "Onion",
+  "month": "2026-11-01",
+  "price": 1844.0653,
+  "arrivals": 315673.2
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-01-01",
+  "price": 3865.8778,
+  "arrivals": 148837.8
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-02-01",
+  "price": 4171.1253,
+  "arrivals": 122786.3
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-03-01",
+  "price": 4355.8731,
+  "arrivals": 119515.2
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-04-01",
+  "price": 4488.4526,
+  "arrivals": 116601.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-05-01",
+  "price": 4380.8173,
+  "arrivals": 120840.6
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-06-01",
+  "price": 4246.752,
+  "arrivals": 118443.6
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-07-01",
+  "price": 4046.1951,
+  "arrivals": 136624.4
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-08-01",
+  "price": 3888.4988,
+  "arrivals": 149559.8
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-09-01",
+  "price": 3718.4707,
+  "arrivals": 146401.3
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-10-01",
+  "price": 3663.6617,
+  "arrivals": 157948.0
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-11-01",
+  "price": 3776.2615,
+  "arrivals": 146590.0
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2024-12-01",
+  "price": 4006.6244,
+  "arrivals": 135103.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-01-01",
+  "price": 4314.0321,
+  "arrivals": 126630.4
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-02-01",
+  "price": 4593.4194,
+  "arrivals": 99578.1
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-03-01",
+  "price": 4845.541,
+  "arrivals": 102552.3
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-04-01",
+  "price": 4939.4808,
+  "arrivals": 97260.1
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-05-01",
+  "price": 4958.7691,
+  "arrivals": 103172.8
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-06-01",
+  "price": 4790.2773,
+  "arrivals": 99565.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-07-01",
+  "price": 4535.016,
+  "arrivals": 114961.0
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-08-01",
+  "price": 4325.2346,
+  "arrivals": 119157.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-09-01",
+  "price": 4196.1449,
+  "arrivals": 128898.2
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-10-01",
+  "price": 4136.684,
+  "arrivals": 135818.0
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-11-01",
+  "price": 4248.8293,
+  "arrivals": 118910.4
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2025-12-01",
+  "price": 4480.7617,
+  "arrivals": 116680.7
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-01-01",
+  "price": 4809.7123,
+  "arrivals": 106706.9
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-02-01",
+  "price": 5146.0861,
+  "arrivals": 85878.8
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-03-01",
+  "price": 5432.1231,
+  "arrivals": 85586.6
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-04-01",
+  "price": 5526.4718,
+  "arrivals": 83089.0
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-05-01",
+  "price": 5553.2551,
+  "arrivals": 83299.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-06-01",
+  "price": 5354.0962,
+  "arrivals": 88392.5
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-07-01",
+  "price": 5157.2037,
+  "arrivals": 97713.1
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-08-01",
+  "price": 4863.1487,
+  "arrivals": 102056.2
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-09-01",
+  "price": 4661.2756,
+  "arrivals": 108488.3
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-10-01",
+  "price": 4648.9864,
+  "arrivals": 113932.8
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "month": "2026-11-01",
+  "price": 4773.7173,
+  "arrivals": 99438.5
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-01-01",
+  "price": 2300.3432,
+  "arrivals": 132029.4
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-02-01",
+  "price": 2436.2907,
+  "arrivals": 111003.5
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-03-01",
+  "price": 2556.3679,
+  "arrivals": 108118.4
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-04-01",
+  "price": 2589.5679,
+  "arrivals": 104329.1
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-05-01",
+  "price": 2559.8333,
+  "arrivals": 110229.8
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-06-01",
+  "price": 2484.6613,
+  "arrivals": 109872.4
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-07-01",
+  "price": 2356.5617,
+  "arrivals": 125688.0
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-08-01",
+  "price": 2229.5309,
+  "arrivals": 140109.8
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-09-01",
+  "price": 2117.876,
+  "arrivals": 136121.2
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-10-01",
+  "price": 2089.2123,
+  "arrivals": 155180.2
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-11-01",
+  "price": 2157.1115,
+  "arrivals": 140703.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2024-12-01",
+  "price": 2274.4859,
+  "arrivals": 129536.0
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-01-01",
+  "price": 2419.5815,
+  "arrivals": 120345.3
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-02-01",
+  "price": 2556.4097,
+  "arrivals": 99832.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-03-01",
+  "price": 2698.5205,
+  "arrivals": 100758.8
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-04-01",
+  "price": 2743.5987,
+  "arrivals": 97454.6
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-05-01",
+  "price": 2712.3432,
+  "arrivals": 103765.6
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-06-01",
+  "price": 2614.8547,
+  "arrivals": 99763.7
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-07-01",
+  "price": 2471.4988,
+  "arrivals": 119913.0
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-08-01",
+  "price": 2320.9949,
+  "arrivals": 124565.1
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-09-01",
+  "price": 2221.0192,
+  "arrivals": 136048.8
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-10-01",
+  "price": 2180.0049,
+  "arrivals": 141637.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-11-01",
+  "price": 2237.2213,
+  "arrivals": 127422.4
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2025-12-01",
+  "price": 2378.6963,
+  "arrivals": 126818.8
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-01-01",
+  "price": 2528.1519,
+  "arrivals": 114947.1
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-02-01",
+  "price": 2732.7806,
+  "arrivals": 90525.5
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-03-01",
+  "price": 2834.3449,
+  "arrivals": 92772.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-04-01",
+  "price": 2872.4603,
+  "arrivals": 91374.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-05-01",
+  "price": 2826.2026,
+  "arrivals": 92470.1
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-06-01",
+  "price": 2714.9141,
+  "arrivals": 97218.7
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-07-01",
+  "price": 2602.3333,
+  "arrivals": 111169.9
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-08-01",
+  "price": 2464.7423,
+  "arrivals": 116349.7
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-09-01",
+  "price": 2358.1449,
+  "arrivals": 122413.1
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-10-01",
+  "price": 2309.0333,
+  "arrivals": 129629.3
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "month": "2026-11-01",
+  "price": 2374.8533,
+  "arrivals": 118980.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-01-01",
+  "price": 1283.1272,
+  "arrivals": 404851.0
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-02-01",
+  "price": 1218.9773,
+  "arrivals": 409731.1
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-03-01",
+  "price": 1153.0321,
+  "arrivals": 464841.6
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-04-01",
+  "price": 1112.2038,
+  "arrivals": 499355.6
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-05-01",
+  "price": 1091.7728,
+  "arrivals": 531264.8
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-06-01",
+  "price": 1473.1307,
+  "arrivals": 326062.1
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-07-01",
+  "price": 1921.0074,
+  "arrivals": 232887.5
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-08-01",
+  "price": 1305.2037,
+  "arrivals": 404202.0
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-09-01",
+  "price": 1323.6587,
+  "arrivals": 362462.3
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-10-01",
+  "price": 1379.3309,
+  "arrivals": 360488.2
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-11-01",
+  "price": 1402.4,
+  "arrivals": 340806.9
+ },
+ {
+  "crop": "Tomato",
+  "month": "2024-12-01",
+  "price": 1381.0833,
+  "arrivals": 344755.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-01-01",
+  "price": 1338.5173,
+  "arrivals": 384632.9
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-02-01",
+  "price": 1273.8417,
+  "arrivals": 369175.6
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-03-01",
+  "price": 1209.9795,
+  "arrivals": 437964.3
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-04-01",
+  "price": 1160.1346,
+  "arrivals": 465885.6
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-05-01",
+  "price": 1139.7827,
+  "arrivals": 490062.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-06-01",
+  "price": 1567.8747,
+  "arrivals": 297618.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-07-01",
+  "price": 2036.4556,
+  "arrivals": 211630.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-08-01",
+  "price": 1376.1026,
+  "arrivals": 363454.2
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-09-01",
+  "price": 1407.9282,
+  "arrivals": 349987.2
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-10-01",
+  "price": 1473.9654,
+  "arrivals": 337361.3
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-11-01",
+  "price": 1498.74,
+  "arrivals": 301003.1
+ },
+ {
+  "crop": "Tomato",
+  "month": "2025-12-01",
+  "price": 1468.5556,
+  "arrivals": 335255.9
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-01-01",
+  "price": 1418.9617,
+  "arrivals": 348456.3
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-02-01",
+  "price": 1341.1111,
+  "arrivals": 345865.1
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-03-01",
+  "price": 1263.291,
+  "arrivals": 401106.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-04-01",
+  "price": 1204.3744,
+  "arrivals": 428222.1
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-05-01",
+  "price": 1194.891,
+  "arrivals": 437241.7
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-06-01",
+  "price": 1625.75,
+  "arrivals": 292581.5
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-07-01",
+  "price": 2121.8198,
+  "arrivals": 197528.9
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-08-01",
+  "price": 1434.3449,
+  "arrivals": 339812.3
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-09-01",
+  "price": 1476.9974,
+  "arrivals": 320245.9
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-10-01",
+  "price": 1537.6667,
+  "arrivals": 314851.0
+ },
+ {
+  "crop": "Tomato",
+  "month": "2026-11-01",
+  "price": 1564.6387,
+  "arrivals": 282661.9
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-01-01",
+  "price": 6761.1321,
+  "arrivals": 147573.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-02-01",
+  "price": 7232.7173,
+  "arrivals": 125513.9
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-03-01",
+  "price": 7713.5026,
+  "arrivals": 119426.5
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-04-01",
+  "price": 8245.2538,
+  "arrivals": 106009.5
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-05-01",
+  "price": 8616.037,
+  "arrivals": 101747.7
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-06-01",
+  "price": 8733.1107,
+  "arrivals": 92069.5
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-07-01",
+  "price": 8668.1123,
+  "arrivals": 98906.6
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-08-01",
+  "price": 8422.7358,
+  "arrivals": 106065.6
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-09-01",
+  "price": 7977.1413,
+  "arrivals": 107229.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-10-01",
+  "price": 7603.4259,
+  "arrivals": 124478.5
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-11-01",
+  "price": 7297.709,
+  "arrivals": 128414.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2024-12-01",
+  "price": 7155.7654,
+  "arrivals": 129282.7
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-01-01",
+  "price": 7369.658,
+  "arrivals": 129982.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-02-01",
+  "price": 7841.9806,
+  "arrivals": 105485.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-03-01",
+  "price": 8365.7474,
+  "arrivals": 102340.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-04-01",
+  "price": 8961.5385,
+  "arrivals": 92160.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-05-01",
+  "price": 9336.0346,
+  "arrivals": 90667.8
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-06-01",
+  "price": 9517.9253,
+  "arrivals": 82111.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-07-01",
+  "price": 9528.5531,
+  "arrivals": 88097.6
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-08-01",
+  "price": 9222.6872,
+  "arrivals": 89171.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-09-01",
+  "price": 8740.0718,
+  "arrivals": 95930.7
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-10-01",
+  "price": 8260.9617,
+  "arrivals": 112086.1
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-11-01",
+  "price": 8501.228,
+  "arrivals": 99226.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2025-12-01",
+  "price": 9495.1765,
+  "arrivals": 89292.7
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-01-01",
+  "price": 10481.3802,
+  "arrivals": 76611.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-02-01",
+  "price": 9327.3958,
+  "arrivals": 80164.6
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-03-01",
+  "price": 9094.9308,
+  "arrivals": 91971.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-04-01",
+  "price": 9715.0295,
+  "arrivals": 82185.8
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-05-01",
+  "price": 10172.3705,
+  "arrivals": 76927.3
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-06-01",
+  "price": 10461.1218,
+  "arrivals": 73944.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-07-01",
+  "price": 10358.3568,
+  "arrivals": 77152.2
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-08-01",
+  "price": 10065.7295,
+  "arrivals": 78786.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-09-01",
+  "price": 9536.6526,
+  "arrivals": 84353.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-10-01",
+  "price": 8972.1099,
+  "arrivals": 94974.4
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "month": "2026-11-01",
+  "price": 8564.8987,
+  "arrivals": 93889.6
+ }
+]

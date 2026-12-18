@@ -1,0 +1,202 @@
+[
+ {
+  "crop": "Onion",
+  "last": 2037.9953,
+  "prev": 2266.9606,
+  "price_change_pct": -10.1001,
+  "volatility": 0.1941,
+  "avg_price": 2060.1624
+ },
+ {
+  "crop": "Tomato",
+  "last": 1473.6824,
+  "prev": 1406.5672,
+  "price_change_pct": 4.7716,
+  "volatility": 0.1826,
+  "avg_price": 1406.7209
+ },
+ {
+  "crop": "Coffee",
+  "last": 38245.5319,
+  "prev": 33596.6603,
+  "price_change_pct": 13.8373,
+  "volatility": 0.1178,
+  "avg_price": 33907.1878
+ },
+ {
+  "crop": "Tur (Red Gram)",
+  "last": 9694.7645,
+  "prev": 8569.3847,
+  "price_change_pct": 13.1326,
+  "volatility": 0.1143,
+  "avg_price": 8754.9624
+ },
+ {
+  "crop": "Ragi (Finger Millet)",
+  "last": 5030.6983,
+  "prev": 4489.9357,
+  "price_change_pct": 12.0439,
+  "volatility": 0.1129,
+  "avg_price": 4537.6
+ },
+ {
+  "crop": "Jowar (Sorghum)",
+  "last": 4171.2498,
+  "prev": 3766.8832,
+  "price_change_pct": 10.7348,
+  "volatility": 0.1082,
+  "avg_price": 3794.7309
+ },
+ {
+  "crop": "Wheat",
+  "last": 2707.4425,
+  "prev": 2570.1376,
+  "price_change_pct": 5.3423,
+  "volatility": 0.104,
+  "avg_price": 2586.4596
+ },
+ {
+  "crop": "Mustard",
+  "last": 6455.3569,
+  "prev": 6136.946,
+  "price_change_pct": 5.1884,
+  "volatility": 0.1033,
+  "avg_price": 6166.7613
+ },
+ {
+  "crop": "Safflower",
+  "last": 6515.3163,
+  "prev": 6235.8878,
+  "price_change_pct": 4.481,
+  "volatility": 0.1029,
+  "avg_price": 6248.4065
+ },
+ {
+  "crop": "Bengal Gram (Chana)",
+  "last": 6357.4305,
+  "prev": 6073.8327,
+  "price_change_pct": 4.6692,
+  "volatility": 0.1019,
+  "avg_price": 6091.4901
+ },
+ {
+  "crop": "Bajra (Pearl Millet)",
+  "last": 3260.5292,
+  "prev": 2981.4791,
+  "price_change_pct": 9.3595,
+  "volatility": 0.1001,
+  "avg_price": 2995.4254
+ },
+ {
+  "crop": "Banana",
+  "last": 1687.9373,
+  "prev": 1599.26,
+  "price_change_pct": 5.5449,
+  "volatility": 0.0989,
+  "avg_price": 1611.5157
+ },
+ {
+  "crop": "Turmeric",
+  "last": 10178.6782,
+  "prev": 9709.7405,
+  "price_change_pct": 4.8296,
+  "volatility": 0.097,
+  "avg_price": 9756.789
+ },
+ {
+  "crop": "Sugarcane",
+  "last": 374.2441,
+  "prev": 360.1639,
+  "price_change_pct": 3.9094,
+  "volatility": 0.0962,
+  "avg_price": 361.3131
+ },
+ {
+  "crop": "Maize",
+  "last": 2538.9374,
+  "prev": 2358.3019,
+  "price_change_pct": 7.6596,
+  "volatility": 0.0923,
+  "avg_price": 2367.5499
+ },
+ {
+  "crop": "Green Gram",
+  "last": 10047.0468,
+  "prev": 9377.0615,
+  "price_change_pct": 7.1449,
+  "volatility": 0.091,
+  "avg_price": 9425.4555
+ },
+ {
+  "crop": "Chilli (Dry)",
+  "last": 15834.5259,
+  "prev": 15017.2773,
+  "price_change_pct": 5.4421,
+  "volatility": 0.0893,
+  "avg_price": 15138.4605
+ },
+ {
+  "crop": "Horse Gram",
+  "last": 5013.5198,
+  "prev": 4776.0361,
+  "price_change_pct": 4.9724,
+  "volatility": 0.0885,
+  "avg_price": 4802.7778
+ },
+ {
+  "crop": "Groundnut",
+  "last": 7637.9543,
+  "prev": 7278.4609,
+  "price_change_pct": 4.9391,
+  "volatility": 0.0874,
+  "avg_price": 7310.252
+ },
+ {
+  "crop": "Rice (Paddy)",
+  "last": 2581.1211,
+  "prev": 2453.6295,
+  "price_change_pct": 5.196,
+  "volatility": 0.087,
+  "avg_price": 2465.204
+ },
+ {
+  "crop": "Soybean",
+  "last": 4877.8797,
+  "prev": 4874.1238,
+  "price_change_pct": 0.0771,
+  "volatility": 0.087,
+  "avg_price": 4870.1329
+ },
+ {
+  "crop": "Sunflower",
+  "last": 8047.8243,
+  "prev": 7644.6625,
+  "price_change_pct": 5.2738,
+  "volatility": 0.0866,
+  "avg_price": 7675.5152
+ },
+ {
+  "crop": "Potato",
+  "last": 1590.0906,
+  "prev": 1554.6224,
+  "price_change_pct": 2.2815,
+  "volatility": 0.0832,
+  "avg_price": 1557.8771
+ },
+ {
+  "crop": "Cotton",
+  "last": 7226.6325,
+  "prev": 7146.3574,
+  "price_change_pct": 1.1233,
+  "volatility": 0.0815,
+  "avg_price": 7184.1649
+ },
+ {
+  "crop": "Arecanut",
+  "last": 40746.2882,
+  "prev": 41147.1136,
+  "price_change_pct": -0.9741,
+  "volatility": 0.0456,
+  "avg_price": 41120.8771
+ }
+]

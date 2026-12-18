@@ -1,0 +1,62 @@
+[
+ {
+  "region": "Central",
+  "2024_rain": 0.9159,
+  "2024_rainfed": 0.7828,
+  "2024_irrigated": 1.0259,
+  "2025_rain": 0.6607,
+  "2025_rainfed": 0.6645,
+  "2025_irrigated": 0.9971,
+  "2026_rain": 1.002,
+  "2026_rainfed": 0.8174,
+  "2026_irrigated": 1.0543
+ },
+ {
+  "region": "Coastal",
+  "2024_rain": 0.9904,
+  "2024_rainfed": 0.6104,
+  "2024_irrigated": 0.8924,
+  "2025_rain": 0.9679,
+  "2025_rainfed": 0.5833,
+  "2025_irrigated": 0.8811,
+  "2026_rain": 1.2314,
+  "2026_rainfed": 0.6768,
+  "2026_irrigated": 0.821
+ },
+ {
+  "region": "Malnad",
+  "2024_rain": 1.011,
+  "2024_rainfed": 0.6831,
+  "2024_irrigated": 0.9437,
+  "2025_rain": 0.9355,
+  "2025_rainfed": 0.6594,
+  "2025_irrigated": 0.9415,
+  "2026_rain": 1.3751,
+  "2026_rainfed": 0.7771,
+  "2026_irrigated": 0.8812
+ },
+ {
+  "region": "North",
+  "2024_rain": 1.0953,
+  "2024_rainfed": 0.8495,
+  "2024_irrigated": 1.0462,
+  "2025_rain": 0.6575,
+  "2025_rainfed": 0.6583,
+  "2025_irrigated": 0.9974,
+  "2026_rain": 1.1233,
+  "2026_rainfed": 0.849,
+  "2026_irrigated": 1.0458
+ },
+ {
+  "region": "South",
+  "2024_rain": 1.0778,
+  "2024_rainfed": 0.8815,
+  "2024_irrigated": 1.0563,
+  "2025_rain": 0.9624,
+  "2025_rainfed": 0.8393,
+  "2025_irrigated": 1.0554,
+  "2026_rain": 0.964,
+  "2026_rainfed": 0.8384,
+  "2026_irrigated": 1.0586
+ }
+]

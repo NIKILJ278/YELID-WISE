@@ -1,0 +1,247 @@
+[
+ {
+  "month": "2024-01-01",
+  "requests": 11673,
+  "farmers": 4909,
+  "area_ha": 23664.0,
+  "mom_pct": null
+ },
+ {
+  "month": "2024-02-01",
+  "requests": 15241,
+  "farmers": 7689,
+  "area_ha": 27241.5,
+  "mom_pct": 30.6
+ },
+ {
+  "month": "2024-03-01",
+  "requests": 8208,
+  "farmers": 5013,
+  "area_ha": 18294.3,
+  "mom_pct": -46.1
+ },
+ {
+  "month": "2024-04-01",
+  "requests": 28913,
+  "farmers": 11936,
+  "area_ha": 70736.5,
+  "mom_pct": 252.3
+ },
+ {
+  "month": "2024-05-01",
+  "requests": 85131,
+  "farmers": 17237,
+  "area_ha": 187664.2,
+  "mom_pct": 194.4
+ },
+ {
+  "month": "2024-06-01",
+  "requests": 112758,
+  "farmers": 18229,
+  "area_ha": 230311.1,
+  "mom_pct": 32.5
+ },
+ {
+  "month": "2024-07-01",
+  "requests": 68047,
+  "farmers": 17109,
+  "area_ha": 137569.5,
+  "mom_pct": -39.7
+ },
+ {
+  "month": "2024-08-01",
+  "requests": 25549,
+  "farmers": 12159,
+  "area_ha": 46296.7,
+  "mom_pct": -62.5
+ },
+ {
+  "month": "2024-09-01",
+  "requests": 42669,
+  "farmers": 14905,
+  "area_ha": 74276.0,
+  "mom_pct": 67.0
+ },
+ {
+  "month": "2024-10-01",
+  "requests": 52117,
+  "farmers": 16222,
+  "area_ha": 96417.8,
+  "mom_pct": 22.1
+ },
+ {
+  "month": "2024-11-01",
+  "requests": 27262,
+  "farmers": 12717,
+  "area_ha": 55687.4,
+  "mom_pct": -47.7
+ },
+ {
+  "month": "2024-12-01",
+  "requests": 34936,
+  "farmers": 13089,
+  "area_ha": 72893.7,
+  "mom_pct": 28.1
+ },
+ {
+  "month": "2025-01-01",
+  "requests": 51649,
+  "farmers": 15199,
+  "area_ha": 104226.6,
+  "mom_pct": 47.8
+ },
+ {
+  "month": "2025-02-01",
+  "requests": 22897,
+  "farmers": 10475,
+  "area_ha": 41163.5,
+  "mom_pct": -55.7
+ },
+ {
+  "month": "2025-03-01",
+  "requests": 9735,
+  "farmers": 5780,
+  "area_ha": 21952.2,
+  "mom_pct": -57.5
+ },
+ {
+  "month": "2025-04-01",
+  "requests": 34368,
+  "farmers": 13325,
+  "area_ha": 84496.4,
+  "mom_pct": 253.0
+ },
+ {
+  "month": "2025-05-01",
+  "requests": 103183,
+  "farmers": 19032,
+  "area_ha": 230428.5,
+  "mom_pct": 200.2
+ },
+ {
+  "month": "2025-06-01",
+  "requests": 136364,
+  "farmers": 20129,
+  "area_ha": 282387.4,
+  "mom_pct": 32.2
+ },
+ {
+  "month": "2025-07-01",
+  "requests": 83372,
+  "farmers": 19315,
+  "area_ha": 170432.2,
+  "mom_pct": -38.9
+ },
+ {
+  "month": "2025-08-01",
+  "requests": 31467,
+  "farmers": 14069,
+  "area_ha": 57616.1,
+  "mom_pct": -62.3
+ },
+ {
+  "month": "2025-09-01",
+  "requests": 53469,
+  "farmers": 17315,
+  "area_ha": 93086.6,
+  "mom_pct": 69.9
+ },
+ {
+  "month": "2025-10-01",
+  "requests": 65380,
+  "farmers": 18819,
+  "area_ha": 121852.2,
+  "mom_pct": 22.3
+ },
+ {
+  "month": "2025-11-01",
+  "requests": 34235,
+  "farmers": 15130,
+  "area_ha": 70534.4,
+  "mom_pct": -47.6
+ },
+ {
+  "month": "2025-12-01",
+  "requests": 44373,
+  "farmers": 15657,
+  "area_ha": 92738.7,
+  "mom_pct": 29.6
+ },
+ {
+  "month": "2026-01-01",
+  "requests": 65711,
+  "farmers": 18079,
+  "area_ha": 131744.5,
+  "mom_pct": 48.1
+ },
+ {
+  "month": "2026-02-01",
+  "requests": 29943,
+  "farmers": 12873,
+  "area_ha": 53467.4,
+  "mom_pct": -54.4
+ },
+ {
+  "month": "2026-03-01",
+  "requests": 13051,
+  "farmers": 7379,
+  "area_ha": 29251.6,
+  "mom_pct": -56.4
+ },
+ {
+  "month": "2026-04-01",
+  "requests": 44451,
+  "farmers": 16484,
+  "area_ha": 109600.8,
+  "mom_pct": 240.6
+ },
+ {
+  "month": "2026-05-01",
+  "requests": 134197,
+  "farmers": 22971,
+  "area_ha": 300195.7,
+  "mom_pct": 201.9
+ },
+ {
+  "month": "2026-06-01",
+  "requests": 177082,
+  "farmers": 24219,
+  "area_ha": 368702.5,
+  "mom_pct": 32.0
+ },
+ {
+  "month": "2026-07-01",
+  "requests": 107920,
+  "farmers": 23480,
+  "area_ha": 222027.2,
+  "mom_pct": -39.1
+ },
+ {
+  "month": "2026-08-01",
+  "requests": 40985,
+  "farmers": 17509,
+  "area_ha": 75722.1,
+  "mom_pct": -62.0
+ },
+ {
+  "month": "2026-09-01",
+  "requests": 69111,
+  "farmers": 21341,
+  "area_ha": 121211.6,
+  "mom_pct": 68.6
+ },
+ {
+  "month": "2026-10-01",
+  "requests": 85437,
+  "farmers": 23219,
+  "area_ha": 160413.7,
+  "mom_pct": 23.6
+ },
+ {
+  "month": "2026-11-01",
+  "requests": 44448,
+  "farmers": 19046,
+  "area_ha": 91378.7,
+  "mom_pct": -48.0
+ }
+]

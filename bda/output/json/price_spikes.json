@@ -1,0 +1,34 @@
+[
+ {
+  "crop": "Tomato",
+  "start": "2024-06-18",
+  "end": "2024-07-26",
+  "peak_ratio": 1.6134,
+  "peak_price": 2202.2667,
+  "days": 34
+ },
+ {
+  "crop": "Tomato",
+  "start": "2025-06-17",
+  "end": "2025-07-26",
+  "peak_ratio": 1.6347,
+  "peak_price": 2337.7,
+  "days": 35
+ },
+ {
+  "crop": "Onion",
+  "start": "2025-09-19",
+  "end": "2025-11-08",
+  "peak_ratio": 1.6585,
+  "peak_price": 4173.1,
+  "days": 44
+ },
+ {
+  "crop": "Tomato",
+  "start": "2026-06-17",
+  "end": "2026-07-25",
+  "peak_ratio": 1.6407,
+  "peak_price": 2442.3333,
+  "days": 34
+ }
+]

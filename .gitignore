@@ -1,0 +1,16 @@
+# big data working folders (regenerate with bda/run_local.ps1)
+bda/data/
+bda/lake/
+bda/.venv/
+bda/streaming/stream_in/
+bda/streaming/_checkpoints/
+bda/metastore_db/
+bda/spark-warehouse/
+derby.log
+__pycache__/
+*.pyc
+
+# keep the small result files: the website and analytics page read them (needed on Vercel)
+!bda/output/
+!bda/output/*.js
+!bda/output/json/

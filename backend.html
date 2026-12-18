@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YIELD WISE - Backend API</title>
+<meta name="claude:search" content="Backend explorer for the YieldWise crop advisor: lists the serverless API endpoints that serve Apache Spark results, shows live JSON responses, and has a form to ask the server-side crop advisor for a district, sowing month and field area. Green and purple developer page with endpoint cards and a JSON viewer.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f1,#0f1a12);--card:light-dark(#fff,#18261b);--ink:light-dark(#1d2b20,#e6efe7);--mute:light-dark(#5c6b60,#9fb3a4);--line:light-dark(#dde6dc,#2a3b2e);--green:#2e7d32;--leaf:#4CAF50}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.15;margin:0 0 .4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+code,pre{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:light-dark(rgba(255,255,255,.95),rgba(15,26,18,.95));border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:12px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;flex:1;white-space:nowrap}.brand img{width:38px;height:38px;border-radius:8px;object-fit:contain;background:#fff}
+.nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:20px}.nav a:hover,.nav a:focus-visible{background:rgba(76,175,80,.15);outline:none}
+.nav a.btn{background:var(--leaf);color:#fff;font-weight:600}
+</style>
+<nav class="nav"><div class="wrap">
+  <div class="brand"><img src="logo.jpg" alt="">YIELD WISE <span class="note" style="font-weight:500">Backend</span></div>
+  <a href="analytics.html">Analytics</a><a class="btn" href="index.html">App</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;padding:40px 0 34px}
+.hero h1{font-size:clamp(28px,4.4vw,46px);max-width:22ch}
+.hero p{max-width:68ch;opacity:.93;font-size:17px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;margin-top:22px}
+.tile{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 14px}
+.tile b{display:block;font-size:clamp(20px,2.4vw,28px);line-height:1.1}.tile span{font-size:13px;opacity:.9}
+</style>
+<header class="hero"><div class="wrap">
+  <h1>The YieldWise backend serves Spark results as a live API</h1>
+  <p>Serverless functions on Vercel read the output of the Apache Spark batch job and answer in JSON. Every link below opens the raw response directly; the buttons show it here.</p>
+  <div class="tiles" id="tiles"></div>
+</div></header>
+
+<main class="wrap">
+
+<style>
+section{padding:34px 0 6px}
+.eps{display:grid;gap:12px}
+.ep{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.get{background:#e8f5e9;color:var(--green);font:700 12px/1 ui-monospace,monospace;padding:6px 8px;border-radius:6px}
+.ep a.url{font-family:ui-monospace,Consolas,monospace;font-size:14px;color:var(--ink);overflow-wrap:anywhere}
+.ep p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+button,select,input{font:inherit;font-size:16px;min-height:44px;border-radius:10px}
+button{background:var(--leaf);color:#fff;border:0;padding:0 16px;font-weight:600;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #9ccc65;outline-offset:2px}
+@media(max-width:620px){.ep{grid-template-columns:1fr}.get{justify-self:start}}
+</style>
+<section>
+  <h2>Endpoints</h2>
+  <p class="note" style="margin:0 0 14px">All are GET requests, need no key, and allow calls from any website (CORS).</p>
+  <div class="eps" id="eps"></div>
+</section>
+
+<style>
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;align-items:end}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+select,input{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin-top:16px}
+.rec div{background:light-dark(#eef6ee,#1f3323);border-radius:12px;padding:10px 12px}.rec b{display:block;font-size:20px}.rec span{font-size:13px;color:var(--mute)}
+</style>
+<section>
+  <h2>Ask the server-side crop advisor</h2>
+  <div class="card">
+    <form class="form" id="advForm">
+      <label>District<select id="district"></select></label>
+      <label>Sowing month<select id="month"></select></label>
+      <label>Field area (hectares)<input id="area" type="number" min="0.1" max="100" step="0.1" value="2"></label>
+      <button type="submit">Get advice</button>
+    </form>
+    <div id="advOut"></div>
+  </div>
+</section>
+
+<style>
+.viewer{background:#0d1b10;color:#d7f2d9;border-radius:14px;padding:0;overflow:hidden;border:1px solid var(--line)}
+.vhead{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 14px;background:#16301b;font-size:13px;flex-wrap:wrap}
+.vhead a{color:#a5d6a7;overflow-wrap:anywhere}
+.viewer pre{margin:0;padding:14px;max-height:520px;overflow:auto;font-size:13px;line-height:1.5;white-space:pre}
+.vhead button{min-height:34px;font-size:13px;padding:0 12px;background:#2e7d32}
+</style>
+<section style="padding-bottom:48px">
+  <h2>Response</h2>
+  <div class="viewer"><div class="vhead"><a id="vUrl" href="api">/api</a><span><span id="vMeta"></span> <button id="copy" type="button">Copy</button></span></div><pre id="vBody">Loading…</pre></div>
+  <p class="note" id="vNote"></p>
+</section>
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IN = n => Number(n).toLocaleString('en-IN');
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const EPS = [
+  ['/api', 'Index of the API: every endpoint and result set, as links'],
+  ['/api/stats', 'Headline numbers: data size, cleaning, KPIs, models, streaming, timings'],
+  ['/api/advice?district=Mysuru&month=June&area=2', 'Crop advice for a district, sowing month and field area'],
+  ['/api/results', 'List of the 41 Spark result sets'],
+  ['/api/results/districts', 'All 30 districts: requests, farmers, profit per hectare, top crop'],
+  ['/api/results/price_spikes', 'Mandi price spikes detected with window functions'],
+  ['/api/results/segments', 'K-Means farmer segments and their profiles'],
+  ['/api/results/yield_model', 'Random Forest yield model: accuracy and feature importance'],
+  ['/api/results/live', 'Last snapshot of the soil-sensor stream and its alerts'],
+];
+$('eps').innerHTML = EPS.map(([u, d]) => `<div class="ep"><span class="get">GET</span><div><a class="url" href="${esc(u)}">${esc(u)}</a><p>${esc(d)}</p></div><button type="button" data-u="${esc(u)}">Show</button></div>`).join('');
+$('eps').addEventListener('click', e => { const u = e.target.closest('button')?.dataset.u; if (u) show(u, true); });
+
+let last = '';
+async function show(u, scroll) {
+  $('vUrl').textContent = u; $('vUrl').href = u; $('vBody').textContent = 'Loading…'; $('vMeta').textContent = '';
+  const t = performance.now();
+  try {
+    const r = await fetch(u);
+    const txt = await r.text();
+    last = txt;
+    $('vMeta').textContent = `${r.status} · ${(txt.length / 1024).toFixed(1)} KB · ${Math.round(performance.now() - t)} ms`;
+    $('vBody').textContent = txt.length > 60000 ? txt.slice(0, 60000) + '\n… (open the link for the full response)' : txt;
+    $('vNote').textContent = '';
+    if (scroll) $('vBody').closest('section').scrollIntoView({behavior: 'smooth'});
+    return r.ok ? JSON.parse(txt) : null;
+  } catch (e) {
+    $('vBody').textContent = 'The API did not answer. It runs on Vercel; opened as a local file or with python -m http.server, only the static pages work.';
+    return null;
+  }
+}
+$('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(last); $('copy').textContent = 'Copied'; setTimeout(() => $('copy').textContent = 'Copy', 1500); } catch (e) {} });
+
+$('month').innerHTML = MONTHS.map(m => `<option${m === 'June' ? ' selected' : ''}>${m}</option>`).join('');
+$('advForm').addEventListener('submit', async e => {
+  e.preventDefault();
+  const u = `/api/advice?district=${encodeURIComponent($('district').value)}&month=${encodeURIComponent($('month').value)}&area=${encodeURIComponent($('area').value)}`;
+  const d = await show(u, false);
+  if (!d) { $('advOut').innerHTML = '<p class="note">No advice returned; see the response below.</p>'; return; }
+  const r = d.recommended;
+  $('advOut').innerHTML = `<h3 style="margin-top:18px">${esc(r.crop)} for ${esc(d.field_area_ha)} ha in ${esc(d.district)}, sown in ${esc(d.sowing_month)}</h3>
+    <div class="rec"><div><b>${IN(r.expected_production_quintals)} q</b><span>expected production</span></div><div><b>₹${IN(r.investment_inr)}</b><span>investment</span></div>
+    <div><b>₹${IN(r.expected_profit_inr)}</b><span>expected profit</span></div><div><b>${esc(r.roi_pct)}%</b><span>return on investment</span></div>
+    <div><b>${esc(r.planting)} → ${esc(r.harvesting)}</b><span>plant → harvest</span></div><div><b>${esc(r.market_demand)} / ${esc(r.risk)}</b><span>demand / risk</span></div></div>
+    <p class="note" style="margin-top:10px">${esc(r.based_on)}. Alternatives: ${d.alternatives.map(a => esc(a.crop)).join(', ') || 'none'}.</p>`;
+});
+
+(async () => {
+  const s = await show('/api/stats', false);
+  if (s) {
+    const tiles = [[IN(s.kpis.requests), 'clean advisory requests'], [IN(s.dataset.raw_rows.mandi_prices), 'mandi price rows'],
+      [s.cleaning.removed_pct + '%', 'dirty rows removed'], [Math.round(100 * s.yield_model.within_20pct) + '%', 'yields predicted within ±20%'],
+      [String(s.kmeans.k), 'farmer segments (K-Means)'], [s.batch_seconds + ' s', 'Spark batch job']];
+    $('tiles').innerHTML = tiles.map(([b, t]) => `<div class="tile"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join('');
+  }
+  try {
+    const r = await fetch('/api/results/crop_db');
+    const db = r.ok ? await r.json() : {};
+    const ds = Object.keys(db).sort();
+    $('district').innerHTML = ds.map(d => `<option${d === 'Mysuru' ? ' selected' : ''}>${esc(d)}</option>`).join('');
+  } catch (e) {}
+})();
+}
+</script>
+</body>
+</html>

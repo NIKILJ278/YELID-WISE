@@ -1,0 +1,74 @@
+{
+ "best_k": 4,
+ "silhouette": 0.3615,
+ "farmers_clustered": 23051,
+ "rule": "elbow at k=4 (next cluster cuts WSSSE by 5.0%), silhouette 0.3615 vs best 0.3652 at k=2",
+ "features": [
+  "log_requests",
+  "log_land",
+  "irrigated",
+  "millet_pulse_share",
+  "grain_share",
+  "cash_share",
+  "horti_share"
+ ],
+ "purity_vs_hidden_personas": 0.7024424103075788,
+ "profiles": [
+  {
+   "prediction": 0,
+   "farmers": 5164,
+   "avg_requests": 79.5298,
+   "avg_land_ha": 4.4427,
+   "irrigated_share": 0.5914,
+   "millet_pulse_share": 0.1322,
+   "grain_share": 0.234,
+   "cash_share": 0.4866,
+   "horti_share": 0.1472,
+   "follow_rate": 0.6733,
+   "avg_profit_ha": 121813.8015,
+   "segment": "Commercial Cash-Crop Farmers"
+  },
+  {
+   "prediction": 1,
+   "farmers": 6164,
+   "avg_requests": 62.2187,
+   "avg_land_ha": 3.3357,
+   "irrigated_share": 0.8248,
+   "millet_pulse_share": 0.1233,
+   "grain_share": 0.6357,
+   "cash_share": 0.1153,
+   "horti_share": 0.1257,
+   "follow_rate": 0.7124,
+   "avg_profit_ha": 118315.1586,
+   "segment": "Irrigated Grain Growers"
+  },
+  {
+   "prediction": 2,
+   "farmers": 4669,
+   "avg_requests": 112.2133,
+   "avg_land_ha": 2.2223,
+   "irrigated_share": 0.8135,
+   "millet_pulse_share": 0.0943,
+   "grain_share": 0.2375,
+   "cash_share": 0.1264,
+   "horti_share": 0.5418,
+   "follow_rate": 0.6993,
+   "avg_profit_ha": 204515.0307,
+   "segment": "Horticulture Growers"
+  },
+  {
+   "prediction": 3,
+   "farmers": 7054,
+   "avg_requests": 41.7628,
+   "avg_land_ha": 1.3758,
+   "irrigated_share": 0.073,
+   "millet_pulse_share": 0.4881,
+   "grain_share": 0.1838,
+   "cash_share": 0.2046,
+   "horti_share": 0.1234,
+   "follow_rate": 0.5642,
+   "avg_profit_ha": 61174.7506,
+   "segment": "Rainfed Smallholders"
+  }
+ ]
+}

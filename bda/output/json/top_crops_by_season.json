@@ -1,0 +1,92 @@
+[
+ {
+  "season": "Kharif",
+  "recommended_crop": "Maize",
+  "n": 267321,
+  "rnk": 1
+ },
+ {
+  "season": "Kharif",
+  "recommended_crop": "Ragi (Finger Millet)",
+  "n": 176250,
+  "rnk": 2
+ },
+ {
+  "season": "Kharif",
+  "recommended_crop": "Chilli (Dry)",
+  "n": 151222,
+  "rnk": 3
+ },
+ {
+  "season": "Kharif",
+  "recommended_crop": "Tomato",
+  "n": 147792,
+  "rnk": 4
+ },
+ {
+  "season": "Kharif",
+  "recommended_crop": "Cotton",
+  "n": 135778,
+  "rnk": 5
+ },
+ {
+  "season": "Rabi",
+  "recommended_crop": "Bengal Gram (Chana)",
+  "n": 111854,
+  "rnk": 1
+ },
+ {
+  "season": "Rabi",
+  "recommended_crop": "Onion",
+  "n": 81693,
+  "rnk": 2
+ },
+ {
+  "season": "Rabi",
+  "recommended_crop": "Potato",
+  "n": 69331,
+  "rnk": 3
+ },
+ {
+  "season": "Rabi",
+  "recommended_crop": "Maize",
+  "n": 46377,
+  "rnk": 4
+ },
+ {
+  "season": "Rabi",
+  "recommended_crop": "Jowar (Sorghum)",
+  "n": 33602,
+  "rnk": 5
+ },
+ {
+  "season": "Summer",
+  "recommended_crop": "Maize",
+  "n": 88598,
+  "rnk": 1
+ },
+ {
+  "season": "Summer",
+  "recommended_crop": "Banana",
+  "n": 78414,
+  "rnk": 2
+ },
+ {
+  "season": "Summer",
+  "recommended_crop": "Sugarcane",
+  "n": 78350,
+  "rnk": 3
+ },
+ {
+  "season": "Summer",
+  "recommended_crop": "Cotton",
+  "n": 20221,
+  "rnk": 4
+ },
+ {
+  "season": "Summer",
+  "recommended_crop": "Rice (Paddy)",
+  "n": 19262,
+  "rnk": 5
+ }
+]

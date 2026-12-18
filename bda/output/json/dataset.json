@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "advisory_requests": 2003019,
+  "harvests": 140215,
+  "farmers": 50000,
+  "districts": 30,
+  "crops": 25,
+  "products": 9,
+  "weather": 31950,
+  "mandi_prices": 606232,
+  "orders": 69896
+ },
+ "raw_csv_mb": {
+  "advisory_requests": 209.7,
+  "harvests": 18.2,
+  "mandi_prices": 39.9
+ },
+ "parquet_mb": {
+  "advisory_requests": 51.1,
+  "harvests": 8.8,
+  "mandi_prices": 6.1
+ },
+ "parquet_partitions": 35,
+ "period": [
+  "2024-01-01",
+  "2026-11-30"
+ ]
+}
