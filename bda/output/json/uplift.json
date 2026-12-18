@@ -1,0 +1,16 @@
+[
+ {
+  "followed": false,
+  "harvests": 48446,
+  "yield_ratio": 0.7903,
+  "profit_ha": 76624.04,
+  "loss_share": 0.0814
+ },
+ {
+  "followed": true,
+  "harvests": 91357,
+  "yield_ratio": 0.9696,
+  "profit_ha": 140340.1133,
+  "loss_share": 0.0323
+ }
+]

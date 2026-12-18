@@ -1,0 +1,101 @@
+[
+ {
+  "product_id": "P04",
+  "name": "DAP Plus",
+  "image": "4.jpg",
+  "unit": "1 kg",
+  "price": 450,
+  "organic": false,
+  "orders": 8734,
+  "units": 24697,
+  "revenue": 11113650
+ },
+ {
+  "product_id": "P01",
+  "name": "NPK 19:19:19 (IFFCO)",
+  "image": "1.jpg",
+  "unit": "1 kg",
+  "price": 400,
+  "organic": false,
+  "orders": 8700,
+  "units": 24727,
+  "revenue": 9890800
+ },
+ {
+  "product_id": "P03",
+  "name": "Plant Booster Liquid",
+  "image": "3.jpg",
+  "unit": "50 ml",
+  "price": 379,
+  "organic": false,
+  "orders": 8762,
+  "units": 24556,
+  "revenue": 9306724
+ },
+ {
+  "product_id": "P06",
+  "name": "Plant Growth Promoter",
+  "image": "7.jpg",
+  "unit": "500 ml",
+  "price": 300,
+  "organic": false,
+  "orders": 8697,
+  "units": 24693,
+  "revenue": 7407900
+ },
+ {
+  "product_id": "P05",
+  "name": "Vermicompost",
+  "image": "6.jpg",
+  "unit": "1 kg",
+  "price": 350,
+  "organic": true,
+  "orders": 6578,
+  "units": 18683,
+  "revenue": 6539050
+ },
+ {
+  "product_id": "P02",
+  "name": "NPK 20:20:20",
+  "image": "2.jpg",
+  "unit": "250 g",
+  "price": 249,
+  "organic": false,
+  "orders": 8688,
+  "units": 24742,
+  "revenue": 6160758
+ },
+ {
+  "product_id": "P09",
+  "name": "Fish Amino Acid",
+  "image": "10.jpg",
+  "unit": "500 ml",
+  "price": 300,
+  "organic": true,
+  "orders": 6701,
+  "units": 19109,
+  "revenue": 5732700
+ },
+ {
+  "product_id": "P08",
+  "name": "Mustard Cake",
+  "image": "9.jpg",
+  "unit": "1 kg",
+  "price": 260,
+  "organic": true,
+  "orders": 6540,
+  "units": 18582,
+  "revenue": 4831320
+ },
+ {
+  "product_id": "P07",
+  "name": "Bone Meal Fertilizer",
+  "image": "8.jpg",
+  "unit": "1 kg",
+  "price": 200,
+  "organic": true,
+  "orders": 6496,
+  "units": 18355,
+  "revenue": 3671000
+ }
+]

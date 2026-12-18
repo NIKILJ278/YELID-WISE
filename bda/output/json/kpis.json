@@ -1,0 +1,18 @@
+{
+ "requests": 1995332,
+ "active_farmers": 48360,
+ "area_advised_ha": 4075683.3000001125,
+ "districts": 30,
+ "crops_recommended": 25,
+ "harvests": 139803,
+ "follow_rate": 0.6534695249744283,
+ "harvest_area_ha": 269465.29999999795,
+ "revenue": 56050270807.18575,
+ "profit": 34452671790.186035,
+ "production_kg": 3543974346.599969,
+ "orders": 69896,
+ "units": 198144,
+ "order_value": 64653902,
+ "farmers": 50000,
+ "production_tonnes": 3543974.346599969
+}

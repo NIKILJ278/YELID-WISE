@@ -1,0 +1,62 @@
+[
+ {
+  "cohort": "2024-Q1",
+  "farmers": 19147,
+  "active_2026": 0.4468
+ },
+ {
+  "cohort": "2024-Q2",
+  "farmers": 1865,
+  "active_2026": 0.4933
+ },
+ {
+  "cohort": "2024-Q3",
+  "farmers": 2107,
+  "active_2026": 0.5491
+ },
+ {
+  "cohort": "2024-Q4",
+  "farmers": 2285,
+  "active_2026": 0.6162
+ },
+ {
+  "cohort": "2025-Q1",
+  "farmers": 2531,
+  "active_2026": 0.7056
+ },
+ {
+  "cohort": "2025-Q2",
+  "farmers": 2803,
+  "active_2026": 0.7738
+ },
+ {
+  "cohort": "2025-Q3",
+  "farmers": 3023,
+  "active_2026": 0.8597
+ },
+ {
+  "cohort": "2025-Q4",
+  "farmers": 3090,
+  "active_2026": 0.967
+ },
+ {
+  "cohort": "2026-Q1",
+  "farmers": 3349,
+  "active_2026": 0.9854
+ },
+ {
+  "cohort": "2026-Q2",
+  "farmers": 3524,
+  "active_2026": 0.9974
+ },
+ {
+  "cohort": "2026-Q3",
+  "farmers": 3693,
+  "active_2026": 0.9745
+ },
+ {
+  "cohort": "2026-Q4",
+  "farmers": 2583,
+  "active_2026": 0.6516
+ }
+]

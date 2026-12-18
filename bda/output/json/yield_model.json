@@ -1,0 +1,59 @@
+{
+ "algorithm": "RandomForestRegressor",
+ "trees": 60,
+ "max_depth": 10,
+ "train_rows": 111863,
+ "test_rows": 27940,
+ "fit_seconds": 19.6,
+ "label": "yield_kg_ha / crop base yield",
+ "r2": 0.3671,
+ "rmse": 0.2556,
+ "r2_absolute_yield": 0.9218,
+ "mape": 0.3016,
+ "within_10pct": 0.3231,
+ "within_15pct": 0.4627,
+ "within_20pct": 0.5859,
+ "baseline_r2_crop_mean": 0.0334,
+ "importances": [
+  {
+   "feature": "irrigation",
+   "importance": 0.3866
+  },
+  {
+   "feature": "crop",
+   "importance": 0.2074
+  },
+  {
+   "feature": "followed",
+   "importance": 0.1364
+  },
+  {
+   "feature": "district",
+   "importance": 0.0914
+  },
+  {
+   "feature": "rain_ratio",
+   "importance": 0.0506
+  },
+  {
+   "feature": "log_area",
+   "importance": 0.0425
+  },
+  {
+   "feature": "soil",
+   "importance": 0.0406
+  },
+  {
+   "feature": "sow_month",
+   "importance": 0.0227
+  },
+  {
+   "feature": "region",
+   "importance": 0.0113
+  },
+  {
+   "feature": "season",
+   "importance": 0.0104
+  }
+ ]
+}

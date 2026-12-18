@@ -1,0 +1,8 @@
+# Not needed on Vercel (Spark runs on the laptop; only bda/output is served)
+bda/data
+bda/lake
+bda/.venv
+bda/streaming/stream_in
+bda/streaming/_checkpoints
+**/__pycache__
+*.pyc

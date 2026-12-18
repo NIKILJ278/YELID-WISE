@@ -4,10 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YIELD WISE - AI Crop Advisor | Complete Solution</title>
-    <script
-        src="https://maps.googleapis.com/maps/api/js?key=INSERT_YOUR_API_KEY&libraries=geocoding&v=weekly"
-        defer
-    ></script>
+    <meta name="claude:search" content="A farming web app for Karnataka with sign-up and login, a dashboard, an AI crop advisor that recommends a crop, yield, profit and season calendar from district, sowing month and field area, and a gallery of fertilizer products with prices. Purple-gradient login screens with floating particles and green buttons; a crop recommendation tool.">
     <style>
         * {
             margin: 0;
@@ -545,6 +542,9 @@
         }
 
         .action-card:nth-child(1) { animation-delay: 1.5s; }
+        .action-card:nth-child(2) { animation-delay: 1.7s; }
+        .action-buttons { flex-wrap: wrap; }
+        .action-card { flex: 1 1 300px; max-width: 480px; }
 
         @keyframes cardPop {
             to {
@@ -982,9 +982,13 @@
                 font-size: 2.2rem;
             }
         }
+            .toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:#2c3e50;color:#fff;padding:14px 24px;border-radius:12px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:9999;max-width:90vw;text-align:center}
+        .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+        .toast.err{background:#c0392b}.toast.ok{background:#2e7d32}
     </style>
 </head>
 <body>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <div class="page-container">
         <div class="page-section login-page active" id="loginPage">
             <div class="particles" id="particles-login"></div>
@@ -992,7 +996,7 @@
             <div class="login-container">
                 <div class="logo-section">
                     <div class="logo">
-                        <img src="C:\Users\nikil\OneDrive\Desktop\YieldWise\logo.jpg" alt="YIELD WISE Logo">
+                        <img src="logo.jpg" alt="YIELD WISE Logo">
                     </div>
                     <div class="logo-text">
                         <h1>Welcome Back</h1>
@@ -1021,7 +1025,7 @@
                         🚀 Login to Dashboard
                     </button>
                     
-                    <a href="#" class="signup-btn" onclick="showPage('signupPage')">
+                    <a href="#" class="signup-btn" onclick="event.preventDefault();showPage('signupPage')">
                         📝 Create New Account
                     </a>
                 </form>
@@ -1041,7 +1045,7 @@
             <div class="signup-container">
                 <div class="logo-section">
                     <div class="logo">
-                        <img src="C:\Users\nikil\OneDrive\Desktop\YieldWise\logo.jpg" alt="YIELD WISE Logo">
+                        <img src="logo.jpg" alt="YIELD WISE Logo">
                     </div>
                     <div class="logo-text">
                         <h1>Create Account</h1>
@@ -1086,7 +1090,7 @@
                         ✅ Sign Up
                     </button>
                     
-                    <a href="#" class="back-to-login-btn" onclick="showPage('loginPage')">
+                    <a href="#" class="back-to-login-btn" onclick="event.preventDefault();showPage('loginPage')">
                         ← Back to Login
                     </a>
                 </form>
@@ -1098,7 +1102,7 @@
                 <div class="nav-container">
                     <div class="nav-logo">
                         <div class="logo-icon">
-                            <img src="C:\Users\nikil\OneDrive\Desktop\YieldWise\logo.jpg" alt="YIELD WISE Logo">
+                            <img src="logo.jpg" alt="YIELD WISE Logo">
                         </div>
                         YIELD WISE
                     </div>
@@ -1106,6 +1110,8 @@
                         <span class="nav-link active" onclick="showPage('dashboardPage')">Dashboard</span>
                         <span class="nav-link" onclick="showPage('cropAdvisorPage')">Crop Advisor</span>
                         <span class="nav-link" onclick="showPage('advisoryProductsPage')">Advisory Products</span>
+                        <a class="nav-link" href="analytics.html">Analytics</a>
+                        <a class="nav-link" href="backend.html">Backend API</a>
                     </div>
                     <div class="user-profile">
                         <div class="user-avatar" id="userAvatar">F</div>
@@ -1125,22 +1131,22 @@
                     <section class="quick-stats">
                         <div class="stat-card">
                             <div class="stat-icon">🌾</div>
-                            <div class="stat-number">25+</div>
+                            <div class="stat-number" id="statCrops">25+</div>
                             <div class="stat-label">Crop Types Supported</div>
                         </div>
                         <div class="stat-card">
                             <div class="stat-icon">🏛️</div>
-                            <div class="stat-number">30</div>
+                            <div class="stat-number" id="statDistricts">30</div>
                             <div class="stat-label">Karnataka Districts</div>
                         </div>
                         <div class="stat-card">
                             <div class="stat-icon">📊</div>
-                            <div class="stat-number">95%</div>
-                            <div class="stat-label">Prediction Accuracy</div>
+                            <div class="stat-number" id="statAcc">95%</div>
+                            <div class="stat-label" id="statAccLabel">Prediction Accuracy</div>
                         </div>
                         <div class="stat-card">
                             <div class="stat-icon">👨‍🌾</div>
-                            <div class="stat-number">1000+</div>
+                            <div class="stat-number" id="statFarmers">1000+</div>
                             <div class="stat-label">Farmers Helped</div>
                         </div>
                     </section>
@@ -1150,6 +1156,11 @@
                             <div class="action-icon">🤖</div>
                             <h3 class="action-title">AI Crop Advisor</h3>
                             <p class="action-description">Get personalized crop recommendations based on your location, soil, and climate conditions</p>
+                        </div>
+                        <div class="action-card" onclick="location.href='analytics.html'" style="background:linear-gradient(135deg,#2e7d32 0%,#4CAF50 100%)">
+                            <div class="action-icon">📊</div>
+                            <h3 class="action-title">Big Data Analytics</h3>
+                            <p class="action-description">See what Apache Spark learned from 2 million advisory requests: trends, districts, drought, prices and farmer segments</p>
                         </div>
                     </section>
                 </div>
@@ -1200,10 +1211,20 @@
                                     <option value="Gadag">Gadag</option>
                                     <option value="Hassan">Hassan</option>
                                     <option value="Haveri">Haveri</option>
+                                    <option value="Kalaburagi">Kalaburagi</option>
+                                    <option value="Kodagu">Kodagu</option>
+                                    <option value="Kolar">Kolar</option>
                                     <option value="Koppal">Koppal</option>
                                     <option value="Mandya">Mandya</option>
                                     <option value="Mysuru">Mysuru</option>
                                     <option value="Raichur">Raichur</option>
+                                    <option value="Ramanagara">Ramanagara</option>
+                                    <option value="Shivamogga">Shivamogga</option>
+                                    <option value="Tumakuru">Tumakuru</option>
+                                    <option value="Udupi">Udupi</option>
+                                    <option value="Uttara Kannada">Uttara Kannada</option>
+                                    <option value="Vijayapura">Vijayapura</option>
+                                    <option value="Yadgir">Yadgir</option>
                                 </select>
                             </div>
 
@@ -1296,7 +1317,21 @@
         </div>
     </div>
 
+    <script src="bda/output/crop_db.js"></script>
     <script>
+        // ==================== HELPERS (toast, safe storage, escaping) ====================
+        let toastTimer;
+        function notify(msg, type) {
+            const t = document.getElementById('toast');
+            t.textContent = msg;
+            t.className = 'toast show ' + (type || '');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => { t.className = 'toast'; }, 3000);
+        }
+        function storeGet(store, key) { try { return window[store].getItem(key); } catch (e) { return null; } }
+        function storeSet(store, key, val) { try { window[store].setItem(key, val); } catch (e) {} }
+        function storeDel(store, key) { try { window[store].removeItem(key); } catch (e) {} }
+        function esc(v) { return String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
         // ==================== GLOBAL VARIABLES AND DATA ====================
         
         // Karnataka Agricultural Database (using your CSV data)
@@ -1417,24 +1452,24 @@
             const confirmPassword = document.getElementById('confirmPassword').value;
 
             if (password !== confirmPassword) {
-                alert("Passwords do not match!");
+                notify("Passwords do not match!", "err");
                 return;
             }
 
             // Check if user already exists
-            const users = JSON.parse(localStorage.getItem('yieldwise_users') || '[]');
+            const users = JSON.parse(storeGet('localStorage','yieldwise_users') || '[]');
             const userExists = users.some(user => user.email === email);
             
             if (userExists) {
-                alert("An account with this email already exists!");
+                notify("An account with this email already exists!", "err");
                 return;
             }
             
             // Add new user
             users.push({ fullName, email, password });
-            localStorage.setItem('yieldwise_users', JSON.stringify(users));
+            storeSet('localStorage','yieldwise_users', JSON.stringify(users));
             
-            alert("Sign up successful! Please login.");
+            notify("Sign up successful! Please login.", "ok");
             showPage('loginPage');
             this.reset();
         });
@@ -1447,12 +1482,12 @@
             const password = document.getElementById('loginPassword').value;
             
             // Find user in localStorage
-            const users = JSON.parse(localStorage.getItem('yieldwise_users') || '[]');
+            const users = JSON.parse(storeGet('localStorage','yieldwise_users') || '[]');
             const user = users.find(u => u.email === email && u.password === password);
 
             if (user) {
                 // Store logged-in user session
-                sessionStorage.setItem('yieldwise_session', JSON.stringify({
+                storeSet('sessionStorage','yieldwise_session', JSON.stringify({
                     fullName: user.fullName,
                     email: user.email,
                     loginTime: new Date().toISOString()
@@ -1462,7 +1497,7 @@
                 updateUserInfo(user.fullName);
                 showPage('dashboardPage');
             } else {
-                alert("Invalid email or password!");
+                notify("Invalid email or password!", "err");
             }
         });
         
@@ -1472,7 +1507,7 @@
         }
 
         function logout() {
-            sessionStorage.removeItem('yieldwise_session');
+            storeDel('sessionStorage','yieldwise_session');
             showPage('loginPage');
             
             // Reset forms
@@ -1532,23 +1567,22 @@
             let bestCrops = [];
             
             // Use Karnataka database or fallback
-            if (karnatakaData[district] && karnatakaData[district][sowingMonth]) {
-                bestCrops = karnatakaData[district][sowingMonth];
+            const sparkDb = window.YW_CROP_DB;
+            if (sparkDb && sparkDb[district] && sparkDb[district][sowingMonth] && sparkDb[district][sowingMonth].length) {
+                bestCrops = sparkDb[district][sowingMonth].map(c => Object.assign({}, c));
+            } else if (karnatakaData[district] && karnatakaData[district][sowingMonth]) {
+                bestCrops = karnatakaData[district][sowingMonth].map(c => Object.assign({}, c));
             } else {
                 // Fallback recommendations based on season
                 bestCrops = getFallbackRecommendation(sowingMonth, district);
             }
             
             // Sort by profit potential and market demand
-            bestCrops.sort((a, b) => {
-                const demandScore = { "Very High": 4, "High": 3, "Medium": 2, "Low": 1 };
-                const riskScore = { "Low": 3, "Medium": 2, "High": 1 };
-                
-                const aScore = (a.profit || 30000) + (demandScore[a.demand] * 5000) + (riskScore[a.risk] * 3000);
-                const bScore = (b.profit || 30000) + (demandScore[b.demand] * 5000) + (riskScore[b.risk] * 3000);
-                
-                return bScore - aScore;
-            });
+            // Risk-adjusted score: expected profit scaled by market demand and by risk
+            const demandMult = { "Very High": 1.15, "High": 1.05, "Medium": 1.0, "Low": 0.85 };
+            const riskMult = { "Low": 1.0, "Medium": 0.85, "High": 0.65 };
+            const score = c => (c.profit || 30000) * (demandMult[c.demand] || 1) * (riskMult[c.risk] || 0.85);
+            bestCrops.sort((a, b) => score(b) - score(a));
             
             const topCrop = bestCrops[0];
             const alternatives = bestCrops.slice(1, 3);
@@ -1582,29 +1616,34 @@
         }
 
         function displayResults(farmerName, fieldArea, topCrop, alternatives, district, sowingMonth) {
-            const totalYield = ((topCrop.yield || 3000) * fieldArea) / 1000; // Convert kg to quintals
+            const totalYield = ((topCrop.yield || 3000) * fieldArea) / 100; // kg -> quintals (1 quintal = 100 kg)
             const totalProfit = (topCrop.profit || 25000) * fieldArea;
-            const costPerHectare = (topCrop.profit || 25000) * 0.3; // Estimated cost as 30% of profit
+            // Spark crop DB carries the real average cost per hectare; older data falls back to an estimate
+            const costPerHectare = topCrop.cost || (topCrop.profit || 25000) * 0.3;
             const totalCost = costPerHectare * fieldArea;
+            const basis = topCrop.samples
+                ? `<p class="note-line" style="font-size:.9rem;color:#7f8c8d">Based on ${topCrop.samples.toLocaleString('en-IN')} harvest reports (${topCrop.source} level) analysed with Apache Spark.</p>`
+                : '';
             
             // Crop Recommendation
             document.getElementById('cropRecommendation').innerHTML = `
-                <p>Hello <span class="highlight">${farmerName}</span>! Based on AI analysis of Karnataka's agricultural database for <strong>${district}</strong> district, we recommend growing <span class="highlight">${topCrop.crop}</span>.</p>
+                <p>Hello <span class="highlight">${esc(farmerName)}</span>! Based on AI analysis of Karnataka's agricultural database for <strong>${district}</strong> district, we recommend growing <span class="highlight">${topCrop.crop}</span>.</p>
                 <p><strong>Why this crop?</strong> This crop shows <span class="highlight">${topCrop.demand || 'High'} market demand</span> with <span class="highlight">${topCrop.risk || 'Medium'} risk</span> levels in your region. The ${topCrop.soil || 'local soil type'} is well-suited for this crop.</p>
                 ${alternatives.length > 0 ? `<p><strong>Alternative options:</strong> ${alternatives.map(alt => alt.crop).join(', ')}</p>` : ''}
+                ${basis}
             `;
             
             // Yield Prediction  
             document.getElementById('yieldPrediction').innerHTML = `
-                <p>For your <span class="highlight">${fieldArea} hectare</span> field in ${district}, our ML models predict:</p>
+                <p>For your <span class="highlight">${fieldArea} hectare</span> field in ${district}, Spark analysis of past harvests estimates:</p>
                 <p><strong>Expected Total Yield:</strong> <span class="highlight">${totalYield.toFixed(1)} quintals</span></p>
-                <p><strong>Yield per Hectare:</strong> ${((topCrop.yield || 3000)/1000).toFixed(1)} quintals/hectare</p>
+                <p><strong>Yield per Hectare:</strong> ${((topCrop.yield || 3000)/100).toFixed(1)} quintals/hectare</p>
                 <p><strong>Water Requirement:</strong> <span class="highlight">${topCrop.water || 'Medium'}</span> (plan irrigation accordingly)</p>
             `;
             
             // Financial Analysis
             document.getElementById('financialInfo').innerHTML = `
-                <p><strong>💰 Expected Total Profit:</strong> <span class="profit-highlight">₹${totalProfit.toLocaleString('en-IN')}</span></p>
+                <p><strong>💰 Expected Total Profit:</strong> <span class="profit-highlight">₹${Math.round(totalProfit).toLocaleString('en-IN')}</span></p>
                 <p><strong>💰 Profit per Hectare:</strong> ₹${(topCrop.profit || 25000).toLocaleString('en-IN')}</p>
                 <p><strong>📊 Total Investment Needed:</strong> ₹${totalCost.toLocaleString('en-IN')}</p>
                 <p><strong>📈 ROI (Return on Investment):</strong> <span class="highlight">${Math.round((totalProfit/totalCost)*100)}%</span></p>
@@ -1622,18 +1661,29 @@
             document.getElementById('timingInfo').innerHTML = `
                 <p><strong>🌱 Optimal Sowing Period:</strong> <span class="highlight">${topCrop.planting || sowingMonth}</span></p>
                 <p><strong>🌾 Expected Harvest:</strong> <span class="highlight">${topCrop.harvesting || 'Season end'}</span></p>
-                <p><strong>📅 Growth Duration:</strong> Approximately 120-150 days for ${topCrop.crop}</p>
+                <p><strong>📅 Growth Duration:</strong> ${topCrop.duration_days ? 'About ' + topCrop.duration_days + ' days' : 'Approximately 120-150 days'} for ${topCrop.crop}</p>
                 <p><strong>🌧️ Season Notes:</strong> Monitor weather conditions and follow Karnataka Agricultural Department guidelines for best results.</p>
             `;
         }
 
         // ==================== INITIALIZATION ====================
         
+        function fillStats() {
+            const st = window.YW_STATS;
+            if (!st) return;
+            document.getElementById('statCrops').textContent = st.crops;
+            document.getElementById('statDistricts').textContent = st.districts;
+            document.getElementById('statAcc').textContent = Math.round(st.within_20pct * 100) + '%';
+            document.getElementById('statAccLabel').textContent = 'Yield predictions within ±20%';
+            document.getElementById('statFarmers').textContent = st.active_farmers.toLocaleString('en-IN');
+        }
+
         window.addEventListener('load', function() {
+            fillStats();
             createParticles('particles-login');
             createParticles('particles-signup');
             
-            const sessionData = sessionStorage.getItem('yieldwise_session');
+            const sessionData = storeGet('sessionStorage','yieldwise_session');
             if (sessionData) {
                 const session = JSON.parse(sessionData);
                 updateUserInfo(session.fullName);

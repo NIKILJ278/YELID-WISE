@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YIELD WISE - Big Data Analytics</title>
+<meta name="claude:search" content="Big data analytics dashboard for the YieldWise crop advisor: two million synthetic advisory requests from Karnataka farmers cleaned and analysed with Apache Spark. Shows request trends, a district map, crop profit and risk, drought impact, mandi price spikes, K-Means farmer segments, a Random Forest yield model and a live soil-sensor stream. Green and purple farm-analytics report with charts and tables.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f1,#0f1a12);--card:light-dark(#ffffff,#18261b);--ink:light-dark(#1d2b20,#e6efe7);--mute:light-dark(#5c6b60,#9fb3a4);--line:light-dark(#dde6dc,#2a3b2e);--green:#2e7d32;--leaf:#4CAF50;--purple:#6a4fb3;--amber:#e08a00;--red:#c62828}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0 0 .4em}h2{font-size:clamp(24px,3.2vw,34px)}h3{font-size:17px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.note{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mute);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+canvas{max-width:100%}
+section{padding:46px 0 10px;scroll-margin-top:64px}
+.lead{color:var(--mute);max-width:70ch;margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:1000;background:light-dark(rgba(255,255,255,.95),rgba(15,26,18,.95));backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}.brand img{width:38px;height:38px;object-fit:contain;border-radius:8px;background:#fff}
+.links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}.links a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:20px}.links a:hover,.links a:focus-visible{background:rgba(76,175,80,.15);outline:none}
+.back{flex:none;background:var(--leaf);color:#fff;text-decoration:none;padding:9px 16px;border-radius:22px;font-weight:600;font-size:14px}
+</style>
+<nav class="nav"><div class="wrap">
+  <div class="brand"><img src="logo.jpg" alt="">YIELD WISE <span class="note" style="font-weight:500">Analytics</span></div>
+  <div class="links">
+    <a href="#pipeline">Pipeline</a><a href="#demand">Demand</a><a href="#districts">Districts</a><a href="#crops">Crops</a><a href="#drought">Drought</a><a href="#prices">Prices</a><a href="#segments">Segments</a><a href="#model">Yield model</a><a href="#products">Products</a><a href="#live">Live sensors</a>
+  </div>
+  <a href="backend.html" style="flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px">API</a>
+  <a class="back" href="index.html">← App</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:#fff;padding:46px 0 40px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);max-width:20ch}
+.hero p{max-width:66ch;opacity:.92;font-size:17px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:26px}
+.kpi{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font-size:clamp(22px,2.6vw,30px);line-height:1.1}.kpi span{font-size:13px;opacity:.9}
+#missing{display:none;background:#fff3cd;color:#5c4400;padding:14px;border-radius:12px;margin-top:20px}
+</style>
+<header class="hero"><div class="wrap">
+  <h1 id="heroTitle">Two million crop-advisor requests, analysed with Apache Spark</h1>
+  <p id="heroSub">Synthetic Karnataka farming data run through a full big data pipeline: HDFS-style landing zone, Spark cleaning, Parquet and Hive ORC storage, Spark SQL, MLlib and Structured Streaming.</p>
+  <div class="kpis" id="kpis"></div>
+  <div id="missing">No results found. Run <code>python bda/batch_analytics.py</code> first, then reload this page.</div>
+</div></header>
+
+<main class="wrap">
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin-bottom:18px}
+.stage{border-radius:14px;padding:14px;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--leaf)}
+.stage b{display:block;font-size:15px}.stage small{color:var(--mute);font-size:13px;display:block;margin-top:4px}
+.ok{color:var(--green);font-weight:700}
+</style>
+<section id="pipeline">
+  <h2>Every injected data problem was caught</h2>
+  <p class="lead">The pipeline has five layers. The generator hides dirty rows on purpose; Spark's cleaning step found each kind again, so the counts below can be checked against the generator's manifest.</p>
+  <div class="flow">
+    <div class="stage"><b>1. Generate</b><small>data_generator.py · 50,000 farmers, ~2M requests, harvests, mandi prices, weather</small></div>
+    <div class="stage"><b>2. Store</b><small>CSV landing zone → Parquet clean zone (year/month) → Hive ORC, 8 buckets</small></div>
+    <div class="stage"><b>3. Clean &amp; analyse</b><small>PySpark DataFrames, window functions, Spark SQL (CTE, PIVOT)</small></div>
+    <div class="stage"><b>4. Learn</b><small>MLlib K-Means segments + Random Forest yield model</small></div>
+    <div class="stage"><b>5. Stream &amp; serve</b><small>Structured Streaming soil sensors → JSON → this page and the app</small></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h3>Cleaning report: advisory requests</h3><div class="scroll"><table id="cleanTable"></table></div><p class="note" id="cleanNote"></p></div>
+    <div class="card"><h3>Storage: raw CSV vs Parquet</h3><canvas id="sizeChart" height="190"></canvas><p class="note" id="sizeNote"></p>
+      <h3 style="margin-top:16px">Batch job time by step</h3><canvas id="timeChart" height="230"></canvas></div>
+  </div>
+</section>
+
+<style>
+.heat{display:grid;grid-template-columns:44px repeat(24,minmax(0,1fr));gap:2px;font-size:11px}
+.heat div{aspect-ratio:1/1;border-radius:3px}.heat .lab{aspect-ratio:auto;color:var(--mute);display:flex;align-items:center}
+.bars .row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 70px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bars .bar{height:14px;border-radius:7px;background:var(--leaf)}.bars .v{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+<section id="demand">
+  <h2 id="demandTitle">Demand grew every year and peaks before each sowing season</h2>
+  <p class="lead">Farmers ask for advice 0 to 2 months before they sow, so requests rise in April–June (Kharif) and September–October (Rabi).</p>
+  <div class="grid g2">
+    <div class="card"><h3>Advisory requests per month</h3><canvas id="monthChart" height="230"></canvas><p class="note" id="monthNote"></p></div>
+    <div class="card"><h3>Requests by planned sowing month</h3><canvas id="sowChart" height="230"></canvas><p class="note" id="leadNote"></p></div>
+    <div class="card"><h3>When farmers use the app (hour × weekday)</h3><div class="heat" id="heat"></div><p class="note" id="heatNote"></p></div>
+    <div class="card"><h3>Channels and languages</h3><div class="bars" id="chanBars"></div><div class="bars" id="langBars" style="margin-top:14px"></div></div>
+  </div>
+</section>
+
+<style>
+#map{height:440px;border-radius:12px;background:light-dark(#e4ecdf,#1d2b20);z-index:1}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:8px}.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+</style>
+<section id="districts">
+  <h2 id="distTitle">Districts</h2>
+  <p class="lead">Circle size shows advisory requests; colour shows average profit per hectare from harvest reports.</p>
+  <div class="grid g2">
+    <div class="card"><div id="map"></div><div class="legend" id="mapLegend"></div></div>
+    <div class="card"><h3>All 30 districts</h3><div class="scroll" style="max-height:470px;overflow-y:auto"><table id="distTable"></table></div></div>
+  </div>
+</section>
+
+<section id="crops">
+  <h2 id="cropTitle">Crops</h2>
+  <p class="lead">Profit per hectare from cleaned harvest reports. Colour shows risk, measured as the variation in profit between farmers (coefficient of variation): <span style="color:#2e7d32">■</span> low, under 0.55 · <span style="color:#e08a00">■</span> medium, 0.55–0.70 · <span style="color:#c62828">■</span> high, over 0.70.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Average profit per hectare by crop</h3><canvas id="cropChart" height="520"></canvas></div>
+    <div class="card"><h3 id="upTitle">Following the advice</h3><div class="kpis" id="upKpis" style="margin-top:6px"></div>
+      <h3 style="margin-top:18px">Yield gain for the same crop (followed vs not)</h3><canvas id="upChart" height="300"></canvas>
+      <p class="note">Yield is measured as a share of each crop's normal yield, so crops can be compared fairly.</p></div>
+  </div>
+</section>
+
+<section id="drought">
+  <h2 id="droughtTitle">The 2025 monsoon failure hit rainfed farms in North Karnataka</h2>
+  <p class="lead">Kharif (June–September) rainfall from the weather table joined with harvest reports in Spark SQL, then pivoted by year.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Monsoon rain, % of normal</h3><canvas id="rainChart" height="250"></canvas></div>
+    <div class="card"><h3>Rainfed Kharif yield (% of normal crop yield)</h3><canvas id="yieldChart" height="250"></canvas><p class="note" id="corrNote"></p></div>
+  </div>
+</section>
+
+<style>
+select{font:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+</style>
+<section id="prices">
+  <h2 id="priceTitle">Mandi price spikes were detected automatically</h2>
+  <p class="lead">Daily APMC prices from 30 districts. A spike is any run of 5+ days where the 7-day average is at least 25% above the 90-day average (window functions + gaps-and-islands).</p>
+  <div class="grid g2">
+    <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">Average modal price, ₹ per quintal</h3><select id="priceCrop" aria-label="Crop"></select></div><canvas id="priceChart" height="250" style="margin-top:10px"></canvas></div>
+    <div class="card"><h3>Detected spike episodes</h3><div class="scroll"><table id="spikeTable"></table></div>
+      <h3 style="margin-top:18px">Price change, last 12 months vs previous 12</h3><div class="bars" id="trendBars"></div></div>
+  </div>
+</section>
+
+<style>
+.seg{border-left:6px solid var(--leaf)}.seg h3{margin-bottom:4px}.seg dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:10px 0 0;font-size:14px}.seg dt{color:var(--mute)}.seg dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+</style>
+<section id="segments">
+  <h2 id="segTitle">K-Means found four kinds of farmer</h2>
+  <p class="lead" id="segLead"></p>
+  <div class="grid g3" id="segCards"></div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>Choosing k: silhouette score</h3><canvas id="kChart" height="220"></canvas></div>
+    <div class="card"><h3>Choosing k: within-cluster error (elbow)</h3><canvas id="wChart" height="220"></canvas></div>
+  </div>
+</section>
+
+<section id="model">
+  <h2 id="modelTitle">Yield model</h2>
+  <p class="lead" id="modelLead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Test-set accuracy</h3><div class="kpis" id="modelKpis" style="margin-top:6px"></div><p class="note" id="modelNote"></p></div>
+    <div class="card"><h3>What drives the prediction (feature importance)</h3><canvas id="impChart" height="250"></canvas></div>
+  </div>
+</section>
+
+<style>
+.prod{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.prod figure{margin:0;background:light-dark(#fff,#223326);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;font-size:13px}
+.prod img{width:100%;height:120px;object-fit:contain}
+.prod b{display:block;font-size:15px}
+</style>
+<section id="products">
+  <h2 id="prodTitle">Advisory products</h2>
+  <p class="lead">Orders placed from the Advisory Products page. Images are the products shown in the app.</p>
+  <div class="card"><div class="prod" id="prodCards"></div></div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>Organic share of orders by year</h3><canvas id="orgChart" height="200"></canvas></div>
+    <div class="card"><h3>Farmers still active in 2026, by sign-up quarter</h3><canvas id="cohChart" height="200"></canvas></div>
+  </div>
+</section>
+
+<style>
+.live-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#9e9e9e;margin-right:6px}.dot.on{background:#43a047;box-shadow:0 0 0 4px rgba(67,160,71,.25)}
+.alerts{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto}.alerts li{padding:9px 10px;border-radius:10px;margin-bottom:6px;font-size:14px}
+.a-dry{background:rgba(224,138,0,.14);border-left:4px solid var(--amber)}.a-rain{background:rgba(25,118,210,.12);border-left:4px solid #1976d2}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px}.tile{border-radius:10px;padding:7px 9px;font-size:12px;color:#fff}.tile b{display:block;font-size:16px}
+</style>
+<section id="live">
+  <div class="live-head"><h2 style="margin:0">Live soil sensors</h2><span class="note" id="liveStatus"><span class="dot"></span>waiting for streaming data</span></div>
+  <p class="lead" style="margin-top:8px">Spark Structured Streaming reads soil-moisture readings from 120 field sensors in 1-minute windows with a 2-minute watermark, and raises alerts for dry stress or heavy rain.</p>
+  <div class="kpis" id="liveKpis" style="--x:0"></div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>Readings and average moisture per minute</h3><canvas id="liveChart" height="220"></canvas></div>
+    <div class="card"><h3>Alerts</h3><ul class="alerts" id="alerts"><li class="note">No alerts yet.</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:18px"><h3>Latest 1-minute soil moisture by district</h3><div class="tiles" id="tiles"></div></div>
+</section>
+
+<section>
+  <h2>Top farmers by profit</h2>
+  <div class="card scroll"><table id="leaders"></table></div>
+  <p class="note" style="margin:18px 0 40px" id="footNote">All figures come from synthetic data generated for a course project (seed 42). They are not real farmers or real prices.</p>
+</section>
+</main>
+
+<style>#liveKpis .kpi{background:var(--card);border-color:var(--line);color:var(--ink)}#upKpis .kpi,#modelKpis .kpi{background:light-dark(#eef6ee,#1f3323);border-color:var(--line);color:var(--ink)}</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="bda/output/dashboard_data.js"></script>
+<script>
+{
+const D = window.YW_DATA;
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IN = n => Math.round(n).toLocaleString('en-IN');
+const lakh = n => '₹' + (n / 1e5).toLocaleString('en-IN', {maximumFractionDigits: 2}) + ' lakh';
+const crore = n => '₹' + (n / 1e7).toLocaleString('en-IN', {maximumFractionDigits: 2}) + ' Cr';
+const pct = (x, d = 1) => (100 * x).toFixed(d) + '%';
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const css = getComputedStyle(document.documentElement);
+const dark = () => matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light' || document.documentElement.dataset.theme === 'dark';
+const GREEN = '#2e7d32', LEAF = '#4CAF50', PURPLE = '#6a4fb3', AMBER = '#e08a00', RED = '#c62828', BLUE = '#1976d2';
+const charts = {};
+function chart(id, cfg) {
+  if (typeof Chart === 'undefined') return;
+  Chart.defaults.color = dark() ? '#b9cbbd' : '#4a5a4e';
+  Chart.defaults.borderColor = dark() ? 'rgba(255,255,255,.08)' : 'rgba(0,0,0,.07)';
+  Chart.defaults.font.family = "'Segoe UI',system-ui,sans-serif";
+  charts[id]?.destroy();
+  cfg.options = Object.assign({responsive: true, maintainAspectRatio: true, animation: matchMedia('(prefers-reduced-motion: reduce)').matches ? false : {duration: 500}}, cfg.options || {});
+  charts[id] = new Chart($(id), cfg);
+}
+function bars(el, items, fmt, color) {
+  const max = Math.max(...items.map(i => Math.abs(i.v))) || 1;
+  $(el).innerHTML = items.map(i => `<div class="row"><span>${esc(i.k)}</span><div class="bar" style="width:${Math.max(2, 100 * Math.abs(i.v) / max)}%;background:${i.c || color || LEAF}"></div><span class="v">${esc(fmt(i.v))}</span></div>`).join('');
+}
+
+if (!D) { $('missing').style.display = 'block'; }
+else try {
+  const K = D.kpis, C = D.cleaning;
+  // ---------- hero
+  $('heroTitle').textContent = `${(C.raw_rows / 1e6).toFixed(1)} million crop-advisor requests, analysed with Apache Spark`;
+  const upl = Object.fromEntries(D.uplift.map(r => [String(r.followed), r]));
+  const kp = [
+    [IN(K.requests), 'clean advisory requests'], [IN(K.active_farmers), `active of ${IN(K.farmers)} farmers`],
+    [IN(K.harvests), 'harvest reports'], [(K.production_tonnes / 1e5).toFixed(1) + ' lakh t', 'crop production reported'],
+    [pct(K.follow_rate, 0), 'of farmers grew the advised crop'],
+    ['+' + (100 * (upl.true.yield_ratio / upl.false.yield_ratio - 1)).toFixed(1) + '%', 'yield when advice was followed'],
+    [pct(D.yield_model.within_20pct, 0), 'yield predictions within ±20%'],
+    [D.timings.total + ' s', `full Spark batch job (${D.run.cores} cores)`],
+  ];
+  $('kpis').innerHTML = kp.map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+  // ---------- cleaning
+  const inj = C.injected || {};
+  const rowsC = [
+    ['Exact duplicates', C.exact_duplicates, inj.duplicate, 'Removed'],
+    ['Missing farmer ID', C.missing_farmer, inj.missing_farmer, 'Removed'],
+    ['Broken timestamp', C.broken_timestamp, inj.broken_timestamp, 'Removed'],
+    ['Missing field area', C.missing_area, inj.missing_area, 'Removed'],
+    ['Zero / negative area', C.negative_area, inj.negative_area, 'Removed'],
+    ['Area over 100 ha', C.area_over_100ha, inj.area_over_100ha, 'Removed'],
+    ['Old district names / casing', C.district_names_fixed, inj.district_alias_or_casing, 'Fixed'],
+    ['Crop name casing', C.crop_names_fixed, inj.crop_casing, 'Fixed'],
+  ];
+  $('cleanTable').innerHTML = '<tr><th>Problem</th><th class="n">Injected</th><th class="n">Found</th><th>Action</th></tr>' +
+    rowsC.map(r => `<tr><td>${r[0]}</td><td class="n">${r[2] != null ? IN(r[2]) : '–'}</td><td class="n">${IN(r[1])}${r[2] === r[1] ? ' <span class="ok">✓</span>' : ''}</td><td>${r[3]}</td></tr>`).join('') +
+    `<tr><th>Total removed</th><th></th><th class="n">${IN(C.total_removed)} (${C.removed_pct}%)</th><th>${IN(C.clean_rows)} kept</th></tr>`;
+  $('cleanNote').textContent = `Harvest reports: ${IN(C.harvest_duplicates)} duplicates and ${IN(C.harvest_yield_outliers)} impossible yields removed (of ${IN(C.injected_harvest?.yield_outlier ?? 0)} injected); ${IN(C.harvest_prices_imputed)} missing prices filled from the district's monthly mandi median.`;
+  const ds = D.dataset;
+  if (ds.raw_csv_mb && ds.parquet_mb) {
+    const tabs = ['advisory_requests', 'harvests', 'mandi_prices'];
+    chart('sizeChart', {type: 'bar', data: {labels: ['Advisory requests', 'Harvests', 'Mandi prices'], datasets: [
+      {label: 'CSV (MB)', data: tabs.map(t => ds.raw_csv_mb[t]), backgroundColor: '#9e9e9e'},
+      {label: 'Parquet (MB)', data: tabs.map(t => ds.parquet_mb[t]), backgroundColor: LEAF}]}, options: {indexAxis: 'y'}});
+    $('sizeNote').textContent = `Advisory requests: ${ds.raw_csv_mb.advisory_requests} MB of CSV → ${ds.parquet_mb.advisory_requests} MB of Parquet (${(ds.raw_csv_mb.advisory_requests / ds.parquet_mb.advisory_requests).toFixed(1)}× smaller), in ${ds.parquet_partitions} year/month partition folders.`;
+  }
+  const tm = Object.entries(D.timings).filter(([k]) => k !== 'total');
+  chart('timeChart', {type: 'bar', data: {labels: tm.map(t => t[0]), datasets: [{label: 'seconds', data: tm.map(t => t[1]), backgroundColor: PURPLE}]}, options: {indexAxis: 'y', plugins: {legend: {display: false}}}});
+
+  // ---------- demand
+  const M = D.monthly;
+  chart('monthChart', {type: 'line', data: {labels: M.map(r => r.month.slice(0, 7)), datasets: [{label: 'Requests', data: M.map(r => r.requests), borderColor: GREEN, backgroundColor: 'rgba(76,175,80,.18)', fill: true, tension: .25, pointRadius: 0}]}, options: {plugins: {legend: {display: false}}, scales: {x: {ticks: {maxTicksLimit: 12}}}}});
+  const Y = D.yearly;
+  const y24 = Y.find(r => r.year === 2024), y25 = Y.find(r => r.year === 2025), y26 = Y.find(r => r.year === 2026);
+  const best = M.reduce((a, b) => (b.mom_pct ?? -1e9) > (a.mom_pct ?? -1e9) ? b : a), worst = M.reduce((a, b) => (b.mom_pct ?? 1e9) < (a.mom_pct ?? 1e9) ? b : a);
+  $('monthNote').textContent = `Yearly: ${IN(y24.requests)} (2024) → ${IN(y25.requests)} (2025) → ${IN(y26.requests)} (2026, Jan–Nov). Biggest jump ${best.mom_pct > 0 ? '+' : ''}${best.mom_pct}% in ${best.month.slice(0, 7)}; biggest drop ${worst.mom_pct}% in ${worst.month.slice(0, 7)}.`;
+  $('demandTitle').textContent = `Requests grew ${(y25.requests / y24.requests * 100 - 100).toFixed(0)}% in 2025 and peak before each sowing season`;
+  const SC = {Kharif: GREEN, Rabi: AMBER, Summer: BLUE};
+  chart('sowChart', {type: 'bar', data: {labels: D.sowing_months.map(r => MON[r.sowing_month - 1]), datasets: [{label: 'Requests', data: D.sowing_months.map(r => r.requests), backgroundColor: D.sowing_months.map(r => SC[r.season])}]}, options: {plugins: {legend: {display: false}}}});
+  const lt = D.lead_time, ltT = lt.reduce((a, b) => a + b.count, 0);
+  $('leadNote').innerHTML = `<span style="color:${GREEN}">■</span> Kharif <span style="color:${AMBER}">■</span> Rabi <span style="color:${BLUE}">■</span> Summer. Planning ahead: ` + lt.map(r => `${pct(r.count / ltT, 0)} for ${r.months_ahead === 0 ? 'the same month' : r.months_ahead + ' month' + (r.months_ahead > 1 ? 's' : '') + ' ahead'}`).join(', ') + '.';
+  // heatmap (dow: 1=Sun .. 7=Sat)
+  const H = {}; let hmax = 0;
+  D.heatmap.forEach(r => { H[r.dow + '-' + r.hour] = r.count; hmax = Math.max(hmax, r.count); });
+  const days = [[2, 'Mon'], [3, 'Tue'], [4, 'Wed'], [5, 'Thu'], [6, 'Fri'], [7, 'Sat'], [1, 'Sun']];
+  let hh = '<div class="lab"></div>' + Array.from({length: 24}, (_, h) => `<div class="lab" style="justify-content:center">${h % 3 === 0 ? h : ''}</div>`).join('');
+  days.forEach(([d, n]) => { hh += `<div class="lab">${n}</div>` + Array.from({length: 24}, (_, h) => { const v = H[d + '-' + h] || 0; return `<div title="${n} ${h}:00 – ${IN(v)} requests" style="background:rgba(46,125,50,${(0.06 + 0.94 * v / hmax).toFixed(3)})"></div>`; }).join(''); });
+  $('heat').innerHTML = hh;
+  const byHour = Array(24).fill(0); D.heatmap.forEach(r => byHour[r.hour] += r.count);
+  const top2 = byHour.map((v, h) => [v, h]).sort((a, b) => b[0] - a[0]).slice(0, 2).map(x => x[1]).sort((a, b) => a - b);
+  $('heatNote').textContent = `Busiest hours: ${top2.map(h => h + ':00').join(' and ')}. Farmers check advice before and after field work; kiosks only open 9 am–5 pm.`;
+  const chT = D.channel_share.reduce((a, b) => a + b.count, 0);
+  bars('chanBars', D.channel_share.map(r => ({k: r.channel, v: r.count / chT})), v => pct(v, 0), GREEN);
+  const lgT = D.languages.reduce((a, b) => a + b.count, 0);
+  bars('langBars', D.languages.map(r => ({k: r.language, v: r.count / lgT})), v => pct(v, 0), PURPLE);
+
+  // ---------- districts
+  const DD = D.districts;
+  const topD = DD[0], bestP = [...DD].sort((a, b) => b.avg_profit_ha - a.avg_profit_ha)[0];
+  $('distTitle').textContent = `${topD.district} sends the most requests; ${bestP.district} earns the most per hectare`;
+  const sortedP = DD.map(r => r.avg_profit_ha).sort((a, b) => a - b);
+  const t1 = sortedP[Math.floor(sortedP.length / 3)], t2 = sortedP[Math.floor(2 * sortedP.length / 3)];
+  const pcol = p => p < t1 ? RED : p < t2 ? AMBER : GREEN;
+  $('mapLegend').innerHTML = `<span><i style="background:${RED}"></i>lowest third (below ${lakh(t1)}/ha)</span><span><i style="background:${AMBER}"></i>middle third</span><span><i style="background:${GREEN}"></i>top third (above ${lakh(t2)}/ha)</span>`;
+  $('distTable').innerHTML = '<tr><th>District</th><th class="n">Requests</th><th class="n">Farmers</th><th class="n">Profit/ha</th><th class="n">Followed</th><th>Top advice</th></tr>' +
+    DD.map(r => `<tr><td>${esc(r.district)}</td><td class="n">${IN(r.requests)}</td><td class="n">${IN(r.farmers)}</td><td class="n" style="color:${pcol(r.avg_profit_ha)}">${lakh(r.avg_profit_ha)}</td><td class="n">${pct(r.follow_rate, 0)}</td><td>${esc(r.top_crop)}</td></tr>`).join('');
+  if (typeof L !== 'undefined') {
+    const map = L.map('map', {scrollWheelZoom: false, attributionControl: true}).setView([14.6, 76.2], 6);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 10, attribution: '© OpenStreetMap'}).addTo(map);
+    const rmax = Math.max(...DD.map(r => r.requests));
+    DD.forEach(r => L.circleMarker([r.lat, r.lon], {radius: 6 + 18 * Math.sqrt(r.requests / rmax), color: '#fff', weight: 1.5, fillColor: pcol(r.avg_profit_ha), fillOpacity: .85})
+      .bindTooltip(`<b>${esc(r.district)}</b> (${esc(r.region)})<br>${IN(r.requests)} requests · ${IN(r.farmers)} farmers<br>Profit ${lakh(r.avg_profit_ha)}/ha · top: ${esc(r.top_crop)}`).addTo(map));
+    DD.forEach(r => L.marker([r.lat, r.lon], {icon: L.divIcon({className: '', html: `<span style="font-size:10px;color:${dark() ? '#e6efe7' : '#1d2b20'};white-space:nowrap;position:relative;left:10px;top:-6px">${esc(r.district)}</span>`})}).addTo(map));
+  }
+
+  // ---------- crops
+  const CR = [...D.crops].sort((a, b) => b.avg_profit_ha - a.avg_profit_ha);
+  const rcol = cv => cv < .55 ? GREEN : cv < .7 ? AMBER : RED;
+  chart('cropChart', {type: 'bar', data: {labels: CR.map(r => r.crop), datasets: [{label: 'Profit per ha (₹)', data: CR.map(r => Math.round(r.avg_profit_ha)), backgroundColor: CR.map(r => rcol(r.profit_cv))}]},
+    options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => { const r = CR[c.dataIndex]; return [`Profit ${lakh(r.avg_profit_ha)}/ha`, `Yield ${IN(r.avg_yield_kg_ha)} kg/ha`, `Loss in ${pct(r.loss_share)} of harvests`, `Risk (CV) ${r.profit_cv.toFixed(2)}`]; }}}}}});
+  $('cropTitle').textContent = `${CR[0].crop} pays most per hectare; ${CR[CR.length - 1].crop} pays least`;
+  $('upKpis').innerHTML = [
+    [pct(upl.true.yield_ratio, 0), 'of normal yield when advice followed'], [pct(upl.false.yield_ratio, 0), 'when farmers chose another crop'],
+    [pct(upl.true.loss_share, 1), 'loss-making harvests (followed)'], [pct(upl.false.loss_share, 1), 'loss-making harvests (other)']]
+    .map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+  const UB = D.uplift_by_crop.slice(0, 14);
+  chart('upChart', {type: 'bar', data: {labels: UB.map(r => r.crop), datasets: [{label: 'Yield gain %', data: UB.map(r => r.uplift_pct), backgroundColor: LEAF}]}, options: {indexAxis: 'y', plugins: {legend: {display: false}}}});
+
+  // ---------- drought
+  const DR = D.drought_region, yrs = [2024, 2025, 2026], YC = {2024: '#90a4ae', 2025: RED, 2026: GREEN};
+  chart('rainChart', {type: 'bar', data: {labels: DR.map(r => r.region), datasets: yrs.map(y => ({label: String(y), data: DR.map(r => Math.round(100 * r[y + '_rain'])), backgroundColor: YC[y]}))}, options: {scales: {y: {title: {display: true, text: '% of normal'}}}}});
+  chart('yieldChart', {type: 'bar', data: {labels: DR.map(r => r.region), datasets: yrs.map(y => ({label: String(y), data: DR.map(r => Math.round(100 * r[y + '_rainfed'])), backgroundColor: YC[y]}))}, options: {scales: {y: {title: {display: true, text: '% of normal yield'}}}}});
+  const N = DR.find(r => r.region === 'North');
+  if (N) $('droughtTitle').textContent = `North Karnataka got ${Math.round(100 * N['2025_rain'])}% of normal monsoon rain in 2025 and rainfed yields fell ${Math.round(100 * (1 - N['2025_rainfed'] / N['2024_rainfed']))}%`;
+  $('corrNote').textContent = `Correlation between monsoon rain and rainfed yield across district-years: r = ${D.rain_yield_corr.toFixed(2)}. Irrigated farms in the North held at ${Math.round(100 * N['2025_irrigated'])}% of normal yield.`;
+
+  // ---------- prices
+  const PM = D.price_monthly, crops = [...new Set(PM.map(r => r.crop))];
+  $('priceCrop').innerHTML = crops.map(c => `<option>${esc(c)}</option>`).join('');
+  const drawPrice = c => { const rr = PM.filter(r => r.crop === c); chart('priceChart', {type: 'line', data: {labels: rr.map(r => r.month.slice(0, 7)), datasets: [{label: c, data: rr.map(r => Math.round(r.price)), borderColor: PURPLE, backgroundColor: 'rgba(106,79,179,.15)', fill: true, tension: .3, pointRadius: 0}]}, options: {plugins: {legend: {display: false}}, scales: {x: {ticks: {maxTicksLimit: 12}}}}}); };
+  $('priceCrop').addEventListener('change', e => drawPrice(e.target.value));
+  drawPrice(crops.includes('Onion') ? 'Onion' : crops[0]); $('priceCrop').value = crops.includes('Onion') ? 'Onion' : crops[0];
+  const SP = D.price_spikes;
+  $('spikeTable').innerHTML = '<tr><th>Crop</th><th>From</th><th>To</th><th class="n">Days</th><th class="n">Peak vs 90-day avg</th></tr>' + SP.map(r => `<tr><td>${esc(r.crop)}</td><td>${r.start}</td><td>${r.end}</td><td class="n">${r.days}</td><td class="n">${r.peak_ratio.toFixed(2)}×</td></tr>`).join('');
+  $('priceTitle').textContent = `${SP.length} mandi price spikes were detected automatically`;
+  const PT = [...D.price_trend].sort((a, b) => b.price_change_pct - a.price_change_pct);
+  bars('trendBars', [...PT.slice(0, 5), ...PT.slice(-3)].map(r => ({k: r.crop, v: r.price_change_pct, c: r.price_change_pct >= 0 ? GREEN : RED})), v => (v > 0 ? '+' : '') + v.toFixed(1) + '%');
+
+  // ---------- segments
+  const SG = D.segments, segCol = {'Rainfed Smallholders': AMBER, 'Irrigated Grain Growers': BLUE, 'Commercial Cash-Crop Farmers': PURPLE, 'Horticulture Growers': GREEN};
+  $('segTitle').textContent = `K-Means found ${SG.best_k} kinds of farmer`;
+  $('segLead').textContent = `${IN(SG.farmers_clustered)} farmers with 3+ harvest reports, ${SG.features.length} scaled features (requests, land, irrigation and crop-group shares). Best k = ${SG.best_k} with silhouette ${SG.silhouette.toFixed(3)}.` + (SG.purity_vs_hidden_personas ? ` Because the data is synthetic we can check the answer: ${pct(SG.purity_vs_hidden_personas, 0)} of farmers landed in the cluster of their hidden persona.` : '');
+  $('segCards').innerHTML = SG.profiles.map(p => `<div class="card seg" style="border-left-color:${segCol[p.segment] || LEAF}"><h3>${esc(p.segment)}</h3><span class="note">${IN(p.farmers)} farmers</span><dl>
+    <dt>Average land</dt><dd>${p.avg_land_ha.toFixed(1)} ha</dd><dt>Irrigated</dt><dd>${pct(p.irrigated_share, 0)}</dd><dt>Requests each</dt><dd>${p.avg_requests.toFixed(0)}</dd>
+    <dt>Millets &amp; pulses</dt><dd>${pct(p.millet_pulse_share, 0)}</dd><dt>Grain &amp; cane</dt><dd>${pct(p.grain_share, 0)}</dd><dt>Cash &amp; oilseed</dt><dd>${pct(p.cash_share, 0)}</dd><dt>Horticulture</dt><dd>${pct(p.horti_share, 0)}</dd>
+    <dt>Follow advice</dt><dd>${pct(p.follow_rate, 0)}</dd><dt>Profit per ha</dt><dd>${lakh(p.avg_profit_ha)}</dd></dl></div>`).join('');
+  const KS = D.kmeans_selection;
+  chart('kChart', {type: 'line', data: {labels: KS.map(r => 'k=' + r.k), datasets: [{label: 'Silhouette', data: KS.map(r => r.silhouette), borderColor: GREEN, pointBackgroundColor: KS.map(r => r.k === SG.best_k ? RED : GREEN), pointRadius: KS.map(r => r.k === SG.best_k ? 7 : 4)}]}, options: {plugins: {legend: {display: false}}}});
+  chart('wChart', {type: 'line', data: {labels: KS.map(r => 'k=' + r.k), datasets: [{label: 'WSSSE', data: KS.map(r => r.wssse), borderColor: PURPLE}]}, options: {plugins: {legend: {display: false}}}});
+
+  // ---------- model
+  const YM = D.yield_model;
+  $('modelTitle').textContent = `The Random Forest predicts ${pct(YM.within_20pct, 0)} of harvests within ±20%`;
+  $('modelLead').textContent = `${YM.trees} trees, depth ${YM.max_depth}, trained on ${IN(YM.train_rows)} harvest reports and tested on ${IN(YM.test_rows)} it had never seen. It predicts yield as a share of the crop's normal yield, from crop, district, soil, irrigation, season, monsoon rain, sowing month, field size and whether the advice was followed.`;
+  $('modelKpis').innerHTML = [[YM.r2.toFixed(3), 'R² on relative yield'], [YM.baseline_r2_crop_mean.toFixed(3), 'R² of a crop-average baseline'], [pct(YM.mape, 1), 'mean absolute % error'],
+    [pct(YM.within_10pct, 0), 'within ±10%'], [pct(YM.within_15pct, 0), 'within ±15%'], [pct(YM.within_20pct, 0), 'within ±20%']].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('modelNote').textContent = `R² on absolute kg/ha is ${YM.r2_absolute_yield.toFixed(3)}, but that number is inflated because crops differ so much in yield (sugarcane vs pulses), so relative yield is the honest measure. Training took ${YM.fit_seconds} s.`;
+  chart('impChart', {type: 'bar', data: {labels: YM.importances.map(r => r.feature.replace('_', ' ')), datasets: [{label: 'Importance', data: YM.importances.map(r => r.importance), backgroundColor: GREEN}]}, options: {indexAxis: 'y', plugins: {legend: {display: false}}}});
+
+  // ---------- products
+  const PR = D.products, prT = PR.reduce((a, b) => a + b.revenue, 0);
+  $('prodTitle').textContent = `${PR[0].name} earned the most of ${crore(prT)} in product sales`;
+  $('prodCards').innerHTML = PR.map(p => `<figure><img src="${esc(p.image)}" alt="${esc(p.name)}"><b>${esc(p.name)}</b>${p.organic ? '<span style="color:' + GREEN + '">Organic · </span>' : ''}₹${p.price} / ${esc(p.unit)}<br><b>${lakh(p.revenue)}</b>${IN(p.units)} units · ${IN(p.orders)} orders</figure>`).join('');
+  chart('orgChart', {type: 'bar', data: {labels: D.organic_share.map(r => r.year), datasets: [{label: 'Organic share', data: D.organic_share.map(r => +(100 * r.organic_share).toFixed(1)), backgroundColor: GREEN}]}, options: {plugins: {legend: {display: false}}, scales: {y: {beginAtZero: true, title: {display: true, text: '% of orders'}}}}});
+  chart('cohChart', {type: 'bar', data: {labels: D.cohorts.map(r => r.cohort), datasets: [{label: 'Active in 2026', data: D.cohorts.map(r => +(100 * r.active_2026).toFixed(1)), backgroundColor: PURPLE}]}, options: {plugins: {legend: {display: false}}, scales: {y: {beginAtZero: true, max: 100, title: {display: true, text: '%'}}}}});
+
+  // ---------- leaders
+  $('leaders').innerHTML = '<tr><th>#</th><th>Farmer</th><th>District</th><th class="n">Harvests</th><th class="n">Total profit</th><th class="n">Followed advice</th></tr>' +
+    D.leaderboard.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.farmer_id)}</td><td>${esc(r.district)}</td><td class="n">${r.harvests}</td><td class="n">${lakh(r.profit)}</td><td class="n">${pct(r.follow_rate, 0)}</td></tr>`).join('');
+  $('footNote').textContent += ` Batch run: Spark ${D.run.spark_version}, ${D.run.master}, finished ${D.run.finished.replace('T', ' ')}.`;
+} catch (e) { console.error(e); $('missing').style.display = 'block'; $('missing').textContent = 'Could not draw the dashboard: ' + e.message; }
+
+// ---------- live stream panel: re-load output/live_data.js every 5 s
+let liveSeen = null;
+function drawLive() {
+  const Lv = window.YW_LIVE;
+  if (!Lv) return;
+  const fresh = Lv.updated && (Date.now() - new Date(Lv.updated).getTime()) < 20000;
+  $('liveStatus').innerHTML = `<span class="dot ${fresh ? 'on' : ''}"></span>${fresh ? 'live · updated ' + esc(Lv.updated.slice(11)) : 'snapshot from stream run ' + esc((Lv.started || '').replace('T', ' ').slice(0, 16))}`;
+  $('liveKpis').innerHTML = [[IN(Lv.readings), 'sensor readings'], [IN(Lv.batches), 'micro-batches'], [IN(Lv.late_readings), 'late readings counted'], [String(Lv.alerts.length), 'alerts raised'], [String(Object.keys(Lv.districts).length), 'districts reporting']]
+    .map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+  const pm = Lv.per_minute || [];
+  if (liveSeen !== Lv.updated) {
+    chart('liveChart', {type: 'bar', data: {labels: pm.map(r => r.start), datasets: [
+      {type: 'bar', label: 'Readings', data: pm.map(r => r.readings), backgroundColor: 'rgba(76,175,80,.55)', yAxisID: 'y'},
+      {type: 'line', label: 'Avg moisture %', data: pm.map(r => r.avg_moisture), borderColor: PURPLE, yAxisID: 'y1', tension: .3}]},
+      options: {animation: false, scales: {y: {position: 'left'}, y1: {position: 'right', grid: {drawOnChartArea: false}}}}});
+    liveSeen = Lv.updated;
+  }
+  $('alerts').innerHTML = Lv.alerts.length ? [...Lv.alerts].reverse().map(a => `<li class="${a.type === 'DRY STRESS' ? 'a-dry' : 'a-rain'}"><b>${esc(a.type)} · ${esc(a.district)}</b> <span class="note">window ${esc(a.window_start)}, raised ${esc(a.raised)}</span><br>${esc(a.message)}</li>`).join('') : '<li class="note">No alerts yet.</li>';
+  const ent = Object.entries(Lv.districts).sort((a, b) => a[1].moisture - b[1].moisture);
+  const mcol = m => m < 15 ? AMBER : m < 22 ? '#8d9e3a' : m < 32 ? GREEN : BLUE;
+  $('tiles').innerHTML = ent.map(([d, v]) => `<div class="tile" style="background:${mcol(v.moisture)}"><b>${v.moisture.toFixed(1)}%</b>${esc(d)}${v.rain > 1 ? ' · ' + v.rain.toFixed(0) + ' mm/h' : ''}</div>`).join('');
+}
+function pollLive() {
+  const s = document.createElement('script');
+  s.src = 'bda/output/live_data.js?t=' + Date.now();
+  s.onload = () => { drawLive(); s.remove(); };
+  s.onerror = () => s.remove();
+  document.body.appendChild(s);
+}
+pollLive();
+setInterval(pollLive, 5000);
+}
+</script>
+</body>
+</html>

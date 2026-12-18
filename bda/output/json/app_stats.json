@@ -1,0 +1,12 @@
+{
+ "crops": 25,
+ "districts": 30,
+ "farmers": 50000,
+ "active_farmers": 48360,
+ "requests": 1995332,
+ "harvests": 139803,
+ "within_20pct": 0.5859,
+ "r2": 0.3671,
+ "advice_yield_uplift_pct": 22.7,
+ "updated": "17 Dec 2026"
+}

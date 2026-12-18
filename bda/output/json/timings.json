@@ -1,0 +1,15 @@
+{
+ "ingest": 8.8,
+ "clean & validate": 64.8,
+ "kpis": 2.3,
+ "trends & seasons": 8.7,
+ "districts": 3.1,
+ "crop economics & advice uplift": 2.0,
+ "drought (Spark SQL)": 3.1,
+ "mandi prices": 5.3,
+ "products & cohorts": 3.1,
+ "kmeans segments": 33.2,
+ "random forest yield model": 29.9,
+ "crop advisor database": 1.0,
+ "total": 179.5
+}

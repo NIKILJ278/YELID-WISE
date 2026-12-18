@@ -1,0 +1,37 @@
+{
+ "raw_rows": 2003019,
+ "exact_duplicates": 2187,
+ "missing_farmer": 1179,
+ "broken_timestamp": 1105,
+ "missing_area": 1113,
+ "negative_area": 1077,
+ "area_over_100ha": 1026,
+ "unknown_district": 0,
+ "unknown_crop": 0,
+ "district_names_fixed": 1172,
+ "crop_names_fixed": 1199,
+ "clean_rows": 1995332,
+ "harvest_raw": 140215,
+ "harvest_duplicates": 150,
+ "harvest_yield_outliers": 262,
+ "harvest_prices_imputed": 191,
+ "total_removed": 7687,
+ "removed_pct": 0.384,
+ "harvest_clean": 139803,
+ "injected": {
+  "duplicate": 2187,
+  "missing_farmer": 1179,
+  "missing_area": 1113,
+  "negative_area": 1077,
+  "area_over_100ha": 1026,
+  "broken_timestamp": 1105,
+  "district_alias_or_casing": 1172,
+  "crop_casing": 1199
+ },
+ "injected_harvest": {
+  "duplicate": 150,
+  "yield_outlier": 281,
+  "missing_price": 191
+ },
+ "generated_seconds": 20.2
+}

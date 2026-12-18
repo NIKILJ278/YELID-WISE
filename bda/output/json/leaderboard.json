@@ -1,0 +1,72 @@
+[
+ {
+  "farmer_id": "F032190",
+  "district": "Chikkamagaluru",
+  "harvests": 8,
+  "profit": 31728633.648,
+  "follow_rate": 0.875
+ },
+ {
+  "farmer_id": "F015411",
+  "district": "Ramanagara",
+  "harvests": 7,
+  "profit": 26908028.485,
+  "follow_rate": 1.0
+ },
+ {
+  "farmer_id": "F012845",
+  "district": "Mandya",
+  "harvests": 8,
+  "profit": 22260112.401,
+  "follow_rate": 0.625
+ },
+ {
+  "farmer_id": "F031560",
+  "district": "Chikkamagaluru",
+  "harvests": 5,
+  "profit": 20378577.866,
+  "follow_rate": 1.0
+ },
+ {
+  "farmer_id": "F005287",
+  "district": "Ballari",
+  "harvests": 8,
+  "profit": 19510242.41,
+  "follow_rate": 0.625
+ },
+ {
+  "farmer_id": "F003521",
+  "district": "Dakshina Kannada",
+  "harvests": 5,
+  "profit": 19056330.142,
+  "follow_rate": 0.6
+ },
+ {
+  "farmer_id": "F024494",
+  "district": "Uttara Kannada",
+  "harvests": 6,
+  "profit": 18625096.546,
+  "follow_rate": 0.5
+ },
+ {
+  "farmer_id": "F013617",
+  "district": "Chikkaballapura",
+  "harvests": 8,
+  "profit": 18426245.334,
+  "follow_rate": 0.75
+ },
+ {
+  "farmer_id": "F006662",
+  "district": "Kolar",
+  "harvests": 7,
+  "profit": 18404544.902,
+  "follow_rate": 0.8571
+ },
+ {
+  "farmer_id": "F049893",
+  "district": "Gadag",
+  "harvests": 6,
+  "profit": 17606465.914,
+  "follow_rate": 1.0
+ }
+]

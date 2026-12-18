@@ -1,0 +1,812 @@
+[
+ {
+  "district": "Bagalkote",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 0.9357,
+  "rainfed_yield": 0.7639,
+  "irrigated_yield": 1.0359,
+  "n": 723
+ },
+ {
+  "district": "Bagalkote",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.5536,
+  "rainfed_yield": 0.5849,
+  "irrigated_yield": 0.9834,
+  "n": 825
+ },
+ {
+  "district": "Bagalkote",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.075,
+  "rainfed_yield": 0.8392,
+  "irrigated_yield": 1.025,
+  "n": 856
+ },
+ {
+  "district": "Ballari",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 0.8556,
+  "rainfed_yield": 0.7354,
+  "irrigated_yield": 1.0412,
+  "n": 811
+ },
+ {
+  "district": "Ballari",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.7583,
+  "rainfed_yield": 0.6734,
+  "irrigated_yield": 1.0142,
+  "n": 878
+ },
+ {
+  "district": "Ballari",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.14,
+  "rainfed_yield": 0.8805,
+  "irrigated_yield": 1.0811,
+  "n": 906
+ },
+ {
+  "district": "Belagavi",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.2665,
+  "rainfed_yield": 0.8997,
+  "irrigated_yield": 1.0449,
+  "n": 1135
+ },
+ {
+  "district": "Belagavi",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.7182,
+  "rainfed_yield": 0.6787,
+  "irrigated_yield": 0.9971,
+  "n": 1236
+ },
+ {
+  "district": "Belagavi",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.3035,
+  "rainfed_yield": 0.9478,
+  "irrigated_yield": 1.0246,
+  "n": 1268
+ },
+ {
+  "district": "Bengaluru Rural",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 0.9985,
+  "rainfed_yield": 0.8583,
+  "irrigated_yield": 1.0365,
+  "n": 514
+ },
+ {
+  "district": "Bengaluru Rural",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.8283,
+  "rainfed_yield": 0.7977,
+  "irrigated_yield": 1.037,
+  "n": 604
+ },
+ {
+  "district": "Bengaluru Rural",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 1.124,
+  "rainfed_yield": 0.9567,
+  "irrigated_yield": 1.0612,
+  "n": 676
+ },
+ {
+  "district": "Bengaluru Urban",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 0.7678,
+  "rainfed_yield": 0.7571,
+  "irrigated_yield": 1.0545,
+  "n": 280
+ },
+ {
+  "district": "Bengaluru Urban",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 1.0693,
+  "rainfed_yield": 0.9497,
+  "irrigated_yield": 1.0338,
+  "n": 288
+ },
+ {
+  "district": "Bengaluru Urban",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 1.14,
+  "rainfed_yield": 0.9365,
+  "irrigated_yield": 1.1098,
+  "n": 353
+ },
+ {
+  "district": "Bidar",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.0909,
+  "rainfed_yield": 0.8624,
+  "irrigated_yield": 1.0517,
+  "n": 645
+ },
+ {
+  "district": "Bidar",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.6587,
+  "rainfed_yield": 0.652,
+  "irrigated_yield": 1.0036,
+  "n": 714
+ },
+ {
+  "district": "Bidar",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 0.8839,
+  "rainfed_yield": 0.7448,
+  "irrigated_yield": 1.0179,
+  "n": 754
+ },
+ {
+  "district": "Chamarajanagara",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 0.9621,
+  "rainfed_yield": 0.8619,
+  "irrigated_yield": 1.019,
+  "n": 386
+ },
+ {
+  "district": "Chamarajanagara",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.89,
+  "rainfed_yield": 0.8246,
+  "irrigated_yield": 1.0479,
+  "n": 420
+ },
+ {
+  "district": "Chamarajanagara",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.8306,
+  "rainfed_yield": 0.7724,
+  "irrigated_yield": 1.0169,
+  "n": 485
+ },
+ {
+  "district": "Chikkaballapura",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 0.9387,
+  "rainfed_yield": 0.831,
+  "irrigated_yield": 1.0728,
+  "n": 581
+ },
+ {
+  "district": "Chikkaballapura",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 1.3344,
+  "rainfed_yield": 0.9745,
+  "irrigated_yield": 1.0963,
+  "n": 662
+ },
+ {
+  "district": "Chikkaballapura",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.7638,
+  "rainfed_yield": 0.762,
+  "irrigated_yield": 1.0174,
+  "n": 762
+ },
+ {
+  "district": "Chikkamagaluru",
+  "region": "Malnad",
+  "yr": 2024,
+  "rain_ratio": 1.0961,
+  "rainfed_yield": 0.6687,
+  "irrigated_yield": 0.926,
+  "n": 588
+ },
+ {
+  "district": "Chikkamagaluru",
+  "region": "Malnad",
+  "yr": 2025,
+  "rain_ratio": 0.8756,
+  "rainfed_yield": 0.591,
+  "irrigated_yield": 0.9053,
+  "n": 642
+ },
+ {
+  "district": "Chikkamagaluru",
+  "region": "Malnad",
+  "yr": 2026,
+  "rain_ratio": 1.4382,
+  "rainfed_yield": 0.7187,
+  "irrigated_yield": 0.8118,
+  "n": 664
+ },
+ {
+  "district": "Chitradurga",
+  "region": "Central",
+  "yr": 2024,
+  "rain_ratio": 0.9713,
+  "rainfed_yield": 0.7999,
+  "irrigated_yield": 1.049,
+  "n": 722
+ },
+ {
+  "district": "Chitradurga",
+  "region": "Central",
+  "yr": 2025,
+  "rain_ratio": 0.52,
+  "rainfed_yield": 0.6025,
+  "irrigated_yield": 0.9758,
+  "n": 812
+ },
+ {
+  "district": "Chitradurga",
+  "region": "Central",
+  "yr": 2026,
+  "rain_ratio": 0.9747,
+  "rainfed_yield": 0.8064,
+  "irrigated_yield": 1.0343,
+  "n": 858
+ },
+ {
+  "district": "Dakshina Kannada",
+  "region": "Coastal",
+  "yr": 2024,
+  "rain_ratio": 1.1137,
+  "rainfed_yield": 0.6427,
+  "irrigated_yield": 0.8936,
+  "n": 358
+ },
+ {
+  "district": "Dakshina Kannada",
+  "region": "Coastal",
+  "yr": 2025,
+  "rain_ratio": 0.9455,
+  "rainfed_yield": 0.5754,
+  "irrigated_yield": 0.9009,
+  "n": 382
+ },
+ {
+  "district": "Dakshina Kannada",
+  "region": "Coastal",
+  "yr": 2026,
+  "rain_ratio": 1.1813,
+  "rainfed_yield": 0.6835,
+  "irrigated_yield": 0.8257,
+  "n": 388
+ },
+ {
+  "district": "Davanagere",
+  "region": "Central",
+  "yr": 2024,
+  "rain_ratio": 0.8604,
+  "rainfed_yield": 0.7657,
+  "irrigated_yield": 1.0028,
+  "n": 760
+ },
+ {
+  "district": "Davanagere",
+  "region": "Central",
+  "yr": 2025,
+  "rain_ratio": 0.8013,
+  "rainfed_yield": 0.7265,
+  "irrigated_yield": 1.0184,
+  "n": 840
+ },
+ {
+  "district": "Davanagere",
+  "region": "Central",
+  "yr": 2026,
+  "rain_ratio": 1.0292,
+  "rainfed_yield": 0.8284,
+  "irrigated_yield": 1.0744,
+  "n": 881
+ },
+ {
+  "district": "Dharwad",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.3477,
+  "rainfed_yield": 0.9572,
+  "irrigated_yield": 1.078,
+  "n": 642
+ },
+ {
+  "district": "Dharwad",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.5832,
+  "rainfed_yield": 0.6243,
+  "irrigated_yield": 1.0052,
+  "n": 745
+ },
+ {
+  "district": "Dharwad",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.3121,
+  "rainfed_yield": 0.9585,
+  "irrigated_yield": 1.096,
+  "n": 767
+ },
+ {
+  "district": "Gadag",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.085,
+  "rainfed_yield": 0.877,
+  "irrigated_yield": 1.0413,
+  "n": 515
+ },
+ {
+  "district": "Gadag",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.4895,
+  "rainfed_yield": 0.5856,
+  "irrigated_yield": 0.9962,
+  "n": 561
+ },
+ {
+  "district": "Gadag",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.2942,
+  "rainfed_yield": 0.9149,
+  "irrigated_yield": 1.0826,
+  "n": 575
+ },
+ {
+  "district": "Hassan",
+  "region": "Malnad",
+  "yr": 2024,
+  "rain_ratio": 1.1054,
+  "rainfed_yield": 0.9035,
+  "irrigated_yield": 1.051,
+  "n": 828
+ },
+ {
+  "district": "Hassan",
+  "region": "Malnad",
+  "yr": 2025,
+  "rain_ratio": 1.0211,
+  "rainfed_yield": 0.8458,
+  "irrigated_yield": 1.0605,
+  "n": 940
+ },
+ {
+  "district": "Hassan",
+  "region": "Malnad",
+  "yr": 2026,
+  "rain_ratio": 1.2686,
+  "rainfed_yield": 0.9804,
+  "irrigated_yield": 1.0814,
+  "n": 1050
+ },
+ {
+  "district": "Haveri",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.2125,
+  "rainfed_yield": 0.9089,
+  "irrigated_yield": 1.0801,
+  "n": 723
+ },
+ {
+  "district": "Haveri",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.5357,
+  "rainfed_yield": 0.6085,
+  "irrigated_yield": 0.9962,
+  "n": 771
+ },
+ {
+  "district": "Haveri",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 0.9852,
+  "rainfed_yield": 0.8065,
+  "irrigated_yield": 1.0247,
+  "n": 801
+ },
+ {
+  "district": "Kalaburagi",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.194,
+  "rainfed_yield": 0.9071,
+  "irrigated_yield": 1.0403,
+  "n": 982
+ },
+ {
+  "district": "Kalaburagi",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.9019,
+  "rainfed_yield": 0.7927,
+  "irrigated_yield": 1.0254,
+  "n": 1035
+ },
+ {
+  "district": "Kalaburagi",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 0.9915,
+  "rainfed_yield": 0.8209,
+  "irrigated_yield": 1.0322,
+  "n": 1064
+ },
+ {
+  "district": "Kodagu",
+  "region": "Malnad",
+  "yr": 2024,
+  "rain_ratio": 1.0247,
+  "rainfed_yield": 0.6295,
+  "irrigated_yield": 0.9037,
+  "n": 331
+ },
+ {
+  "district": "Kodagu",
+  "region": "Malnad",
+  "yr": 2025,
+  "rain_ratio": 0.9108,
+  "rainfed_yield": 0.6129,
+  "irrigated_yield": 0.8818,
+  "n": 390
+ },
+ {
+  "district": "Kodagu",
+  "region": "Malnad",
+  "yr": 2026,
+  "rain_ratio": 1.3987,
+  "rainfed_yield": 0.7012,
+  "irrigated_yield": 0.8172,
+  "n": 401
+ },
+ {
+  "district": "Kolar",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 1.2149,
+  "rainfed_yield": 0.9601,
+  "irrigated_yield": 1.0531,
+  "n": 677
+ },
+ {
+  "district": "Kolar",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 1.0535,
+  "rainfed_yield": 0.8721,
+  "irrigated_yield": 1.0752,
+  "n": 759
+ },
+ {
+  "district": "Kolar",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.8114,
+  "rainfed_yield": 0.7621,
+  "irrigated_yield": 1.037,
+  "n": 856
+ },
+ {
+  "district": "Koppal",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.051,
+  "rainfed_yield": 0.8236,
+  "irrigated_yield": 1.0453,
+  "n": 589
+ },
+ {
+  "district": "Koppal",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.5718,
+  "rainfed_yield": 0.6245,
+  "irrigated_yield": 0.959,
+  "n": 696
+ },
+ {
+  "district": "Koppal",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 0.7808,
+  "rainfed_yield": 0.7147,
+  "irrigated_yield": 1.0001,
+  "n": 728
+ },
+ {
+  "district": "Mandya",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 1.0707,
+  "rainfed_yield": 0.8486,
+  "irrigated_yield": 1.0825,
+  "n": 753
+ },
+ {
+  "district": "Mandya",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.7676,
+  "rainfed_yield": 0.7194,
+  "irrigated_yield": 1.0465,
+  "n": 866
+ },
+ {
+  "district": "Mandya",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 1.086,
+  "rainfed_yield": 0.8793,
+  "irrigated_yield": 1.0772,
+  "n": 966
+ },
+ {
+  "district": "Mysuru",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 1.3347,
+  "rainfed_yield": 0.9791,
+  "irrigated_yield": 1.0804,
+  "n": 995
+ },
+ {
+  "district": "Mysuru",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.8118,
+  "rainfed_yield": 0.7536,
+  "irrigated_yield": 1.0339,
+  "n": 1074
+ },
+ {
+  "district": "Mysuru",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.9698,
+  "rainfed_yield": 0.8141,
+  "irrigated_yield": 1.0542,
+  "n": 1231
+ },
+ {
+  "district": "Raichur",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.0525,
+  "rainfed_yield": 0.8047,
+  "irrigated_yield": 1.0355,
+  "n": 806
+ },
+ {
+  "district": "Raichur",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.6311,
+  "rainfed_yield": 0.6554,
+  "irrigated_yield": 0.9836,
+  "n": 905
+ },
+ {
+  "district": "Raichur",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.6105,
+  "rainfed_yield": 0.9072,
+  "irrigated_yield": 1.0793,
+  "n": 936
+ },
+ {
+  "district": "Ramanagara",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 1.4367,
+  "rainfed_yield": 0.9748,
+  "irrigated_yield": 1.0602,
+  "n": 424
+ },
+ {
+  "district": "Ramanagara",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.9769,
+  "rainfed_yield": 0.8483,
+  "irrigated_yield": 1.0544,
+  "n": 458
+ },
+ {
+  "district": "Ramanagara",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.974,
+  "rainfed_yield": 0.8287,
+  "irrigated_yield": 1.0782,
+  "n": 506
+ },
+ {
+  "district": "Shivamogga",
+  "region": "Malnad",
+  "yr": 2024,
+  "rain_ratio": 0.8177,
+  "rainfed_yield": 0.5309,
+  "irrigated_yield": 0.8942,
+  "n": 679
+ },
+ {
+  "district": "Shivamogga",
+  "region": "Malnad",
+  "yr": 2025,
+  "rain_ratio": 0.9345,
+  "rainfed_yield": 0.5881,
+  "irrigated_yield": 0.9185,
+  "n": 724
+ },
+ {
+  "district": "Shivamogga",
+  "region": "Malnad",
+  "yr": 2026,
+  "rain_ratio": 1.395,
+  "rainfed_yield": 0.7082,
+  "irrigated_yield": 0.8144,
+  "n": 746
+ },
+ {
+  "district": "Tumakuru",
+  "region": "South",
+  "yr": 2024,
+  "rain_ratio": 0.9764,
+  "rainfed_yield": 0.863,
+  "irrigated_yield": 1.0474,
+  "n": 1058
+ },
+ {
+  "district": "Tumakuru",
+  "region": "South",
+  "yr": 2025,
+  "rain_ratio": 0.9295,
+  "rainfed_yield": 0.814,
+  "irrigated_yield": 1.0735,
+  "n": 1209
+ },
+ {
+  "district": "Tumakuru",
+  "region": "South",
+  "yr": 2026,
+  "rain_ratio": 0.9764,
+  "rainfed_yield": 0.8337,
+  "irrigated_yield": 1.0756,
+  "n": 1299
+ },
+ {
+  "district": "Udupi",
+  "region": "Coastal",
+  "yr": 2024,
+  "rain_ratio": 1.0033,
+  "rainfed_yield": 0.623,
+  "irrigated_yield": 0.8992,
+  "n": 292
+ },
+ {
+  "district": "Udupi",
+  "region": "Coastal",
+  "yr": 2025,
+  "rain_ratio": 1.0112,
+  "rainfed_yield": 0.569,
+  "irrigated_yield": 0.858,
+  "n": 327
+ },
+ {
+  "district": "Udupi",
+  "region": "Coastal",
+  "yr": 2026,
+  "rain_ratio": 1.3555,
+  "rainfed_yield": 0.6902,
+  "irrigated_yield": 0.8447,
+  "n": 329
+ },
+ {
+  "district": "Uttara Kannada",
+  "region": "Coastal",
+  "yr": 2024,
+  "rain_ratio": 0.8542,
+  "rainfed_yield": 0.5655,
+  "irrigated_yield": 0.8844,
+  "n": 369
+ },
+ {
+  "district": "Uttara Kannada",
+  "region": "Coastal",
+  "yr": 2025,
+  "rain_ratio": 0.9469,
+  "rainfed_yield": 0.6054,
+  "irrigated_yield": 0.8844,
+  "n": 398
+ },
+ {
+  "district": "Uttara Kannada",
+  "region": "Coastal",
+  "yr": 2026,
+  "rain_ratio": 1.1575,
+  "rainfed_yield": 0.6566,
+  "irrigated_yield": 0.7925,
+  "n": 405
+ },
+ {
+  "district": "Vijayapura",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 0.9079,
+  "rainfed_yield": 0.7639,
+  "irrigated_yield": 1.0043,
+  "n": 876
+ },
+ {
+  "district": "Vijayapura",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.6148,
+  "rainfed_yield": 0.6507,
+  "irrigated_yield": 1.0033,
+  "n": 1019
+ },
+ {
+  "district": "Vijayapura",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 0.8731,
+  "rainfed_yield": 0.7609,
+  "irrigated_yield": 1.0028,
+  "n": 1060
+ },
+ {
+  "district": "Yadgir",
+  "region": "North",
+  "yr": 2024,
+  "rain_ratio": 1.1441,
+  "rainfed_yield": 0.8904,
+  "irrigated_yield": 1.0562,
+  "n": 514
+ },
+ {
+  "district": "Yadgir",
+  "region": "North",
+  "yr": 2025,
+  "rain_ratio": 0.8729,
+  "rainfed_yield": 0.7694,
+  "irrigated_yield": 1.0016,
+  "n": 612
+ },
+ {
+  "district": "Yadgir",
+  "region": "North",
+  "yr": 2026,
+  "rain_ratio": 1.2296,
+  "rainfed_yield": 0.8922,
+  "irrigated_yield": 1.083,
+  "n": 629
+ }
+]

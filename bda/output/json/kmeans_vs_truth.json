@@ -1,0 +1,82 @@
+[
+ {
+  "prediction": 0,
+  "persona": "commercial_cash",
+  "count": 3359
+ },
+ {
+  "prediction": 0,
+  "persona": "irrigated_grain",
+  "count": 863
+ },
+ {
+  "prediction": 0,
+  "persona": "rainfed_smallholder",
+  "count": 598
+ },
+ {
+  "prediction": 0,
+  "persona": "horticulture",
+  "count": 344
+ },
+ {
+  "prediction": 1,
+  "persona": "irrigated_grain",
+  "count": 3616
+ },
+ {
+  "prediction": 1,
+  "persona": "commercial_cash",
+  "count": 1646
+ },
+ {
+  "prediction": 1,
+  "persona": "horticulture",
+  "count": 470
+ },
+ {
+  "prediction": 1,
+  "persona": "rainfed_smallholder",
+  "count": 432
+ },
+ {
+  "prediction": 2,
+  "persona": "horticulture",
+  "count": 3096
+ },
+ {
+  "prediction": 2,
+  "persona": "commercial_cash",
+  "count": 723
+ },
+ {
+  "prediction": 2,
+  "persona": "irrigated_grain",
+  "count": 537
+ },
+ {
+  "prediction": 2,
+  "persona": "rainfed_smallholder",
+  "count": 313
+ },
+ {
+  "prediction": 3,
+  "persona": "rainfed_smallholder",
+  "count": 6121
+ },
+ {
+  "prediction": 3,
+  "persona": "irrigated_grain",
+  "count": 504
+ },
+ {
+  "prediction": 3,
+  "persona": "commercial_cash",
+  "count": 297
+ },
+ {
+  "prediction": 3,
+  "persona": "horticulture",
+  "count": 132
+ }
+]
